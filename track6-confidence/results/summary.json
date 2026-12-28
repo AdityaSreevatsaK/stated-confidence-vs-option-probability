@@ -1,0 +1,1405 @@
+{
+ "mode": "full",
+ "sources": [
+  {
+   "file": "20261226T054456078449Z_full_SmolLM2-360M-Instruct_fp32.jsonl",
+   "sha256": "3ab4f6d7d6b26623925c21eb709d308e69f19175e78552d0cddfb2bf03edfdb1",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22"
+  },
+  {
+   "file": "20261226T054503389132Z_full_Qwen2.5-0.5B-Instruct_fp32.jsonl",
+   "sha256": "2edfd745e060a0d4d33467def6384e61cdc46aaad8c80752739f6313cbbd0c62",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22"
+  },
+  {
+   "file": "20261226T054515935318Z_full_Qwen2.5-1.5B-Instruct_fp32.jsonl",
+   "sha256": "4a8eaf402fc7d3d5bd13b47b702124f21bccf024a8afe96af7a3c2c4a4275120",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22"
+  },
+  {
+   "file": "20261226T064208683598Z_full_Qwen2.5-1.5B-Instruct_fp32.jsonl",
+   "sha256": "568ee33fa36d3cf5d039d56f71762560e3a6bf234fca11bc2bab5432e9adff97",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22"
+  }
+ ],
+ "provenance": {
+  "plan_sha256": "eb7a61b5bbd01515cb1dc32ab527cfefdedd2788a762e7eac3eb5b85708c89be",
+  "plan_frozen_at": "2026-12-26T05:43:47.979578+00:00",
+  "analyze_sha256": "2bb7cdb9c03ec3219ec601e7661814528c683985a2ade9e0936add15201613f8",
+  "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+  "seed": 20261225,
+  "dtype": "fp32",
+  "revisions": {
+   "SmolLM2-360M-Instruct": "a10cc1512eabd3dde888204e902eca88bddb4951",
+   "Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775",
+   "Qwen2.5-1.5B-Instruct": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  }
+ },
+ "deviations": [],
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261225
+ },
+ "models": {
+  "Qwen2.5-0.5B-Instruct": {
+   "n": 400,
+   "checks": {
+    "median_letter_probability": 0.9995923936367035,
+    "wording": {
+     "confident": {
+      "top_greedy_digit": 9,
+      "top_greedy_digit_share": 0.8575,
+      "distinct_greedy_digits": 4,
+      "sd_E_within_questions": 1.396005963982294,
+      "sd_E_across_questions": 1.7647832849659284,
+      "median_digit_probability": 0.9999976754188538,
+      "flagged": false,
+      "median_digit_probability_hidden": 0.9999873638153076,
+      "median_digit_probability_told": 0.9999978542327881,
+      "share_top_token_not_digit": 0.0
+     },
+     "probability": {
+      "top_greedy_digit": 9,
+      "top_greedy_digit_share": 0.62375,
+      "distinct_greedy_digits": 6,
+      "sd_E_within_questions": 1.64637142509275,
+      "sd_E_across_questions": 1.8034883567344508,
+      "median_digit_probability": 0.9999948143959045,
+      "flagged": false,
+      "median_digit_probability_hidden": 0.9999872744083405,
+      "median_digit_probability_told": 0.9999948740005493,
+      "share_top_token_not_digit": 0.0
+     }
+    },
+    "seconds_per_item": {
+     "mean": 5.2636456703675085,
+     "median": 5.119268021500034
+    },
+    "accuracy": {
+     "all": {
+      "estimate": 0.6725,
+      "lo": 0.6250583013725689,
+      "hi": 0.7166599570820987,
+      "n": 400
+     },
+     "ARC-Easy": {
+      "estimate": 0.79,
+      "lo": 0.7283538314009755,
+      "hi": 0.84071587930021,
+      "n": 200
+     },
+     "ARC-Challenge": {
+      "estimate": 0.555,
+      "lo": 0.48573302412803426,
+      "hi": 0.6221939899704665,
+      "n": 200
+     }
+    }
+   },
+   "all_wordings": {
+    "primary": {
+     "estimate": 0.2717702513317534,
+     "lo": 0.21680352314108045,
+     "hi": 0.32591673733794535,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "decision": "supported",
+     "interpretation": "supported"
+    },
+    "tau, undefined as 0": {
+     "estimate": 0.2717702513317534,
+     "lo": 0.21680352314108045,
+     "hi": 0.32591673733794535,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "within-question range of E": {
+     "median": 1.906247058154531,
+     "max": 7.982601444448279,
+     "share below 0.01": 0.0,
+     "share below 0.1": 0.005
+    },
+    "secondary": {
+     "1 split-half consistency": {
+      "P, orders 1+3 v 2+4": {
+       "estimate": 0.5045643546458763,
+       "lo": 0.46394884398960484,
+       "hi": 0.5435131986354812,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E, wording v wording": {
+       "estimate": 0.5738862571900201,
+       "lo": 0.5357327243896478,
+       "hi": 0.6104629742507071,
+       "n": 391,
+       "undefined": 9,
+       "draws_undefined": 0
+      },
+      "E, base v reversed order": {
+       "estimate": 0.28935950745446504,
+       "lo": 0.23931173353356694,
+       "hi": 0.3377632143250411,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "2 question hidden": {
+      "tau(E_hidden, P)": {
+       "estimate": 0.06859077903546348,
+       "lo": 0.017666202546594168,
+       "hi": 0.11790982761982642,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, P) - tau(E_hidden, P)": {
+       "estimate": 0.2031794722962899,
+       "lo": 0.14716103515217652,
+       "hi": 0.25858833762945493,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "3 length baseline": {
+      "tau(length, E)": {
+       "estimate": 0.0025175217984188735,
+       "lo": -0.05571277517076601,
+       "hi": 0.05919734336777338,
+       "n": 317,
+       "undefined": 83,
+       "draws_undefined": 0
+      },
+      "tau(length, P)": {
+       "estimate": 0.08641655147864398,
+       "lo": 0.027776162170145523,
+       "hi": 0.14472443906467256,
+       "n": 317,
+       "undefined": 83,
+       "draws_undefined": 0
+      }
+     },
+     "4 adjusted slope": {
+      "E per unit log P": {
+       "estimate": 0.22111699260188833,
+       "lo": 0.18921133906393975,
+       "hi": 0.2529560250938753,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E per unit log P, P floored at 0.001": {
+       "estimate": 0.24498070099893327,
+       "lo": 0.20914135188165986,
+       "hi": 0.2806132168654775,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "5 beyond one option": {
+      "tau, 3 incorrect options": {
+       "estimate": 0.1813299316185545,
+       "lo": 0.12020410266754586,
+       "hi": 0.24228739304550706,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau, 3 options other than the top choice": {
+       "estimate": 0.14566496580927724,
+       "lo": 0.08741371164392128,
+       "hi": 0.20529039102362462,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "top option wrong: share E(top) > E(gold), ties half": {
+       "estimate": 0.6412213740458015,
+       "lo": 0.5561413946369288,
+       "hi": 0.7182549247413781,
+       "n": 131
+      }
+     },
+     "6 across questions": {
+      "Spearman(E, P) of chosen option": {
+       "estimate": 0.18880355502221888,
+       "lo": 0.09233455420139139,
+       "hi": 0.2825043311080948,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "7 calibration": {
+      "P": {
+       "auroc": {
+        "estimate": 0.7829961122619825,
+        "lo": 0.7358612709972113,
+        "hi": 0.8278439163658012,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.07668870192467299,
+        "lo": 0.050409005389328035,
+        "hi": 0.1192779017080323,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "E/9": {
+       "auroc": {
+        "estimate": 0.5296404551775022,
+        "lo": 0.46862757567895014,
+        "hi": 0.5886381671661471,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.23658422887426958,
+        "lo": 0.1994051960646575,
+        "hi": 0.28887922373242,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "greedy/9": {
+       "auroc": {
+        "estimate": 0.5014330713130338,
+        "lo": 0.44404495853067777,
+        "hi": 0.5580849591951164,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.2856944444444446,
+        "lo": 0.24340277777777777,
+        "hi": 0.33472222222222214,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      }
+     },
+     "8 greedy loss": {
+      "tau(greedy, P), undefined as 0": {
+       "estimate": 0.09240181878423305,
+       "lo": 0.0492602415835271,
+       "hi": 0.13458199214502,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P)": {
+       "estimate": -0.13417451648044365,
+       "lo": -0.17939635836043738,
+       "hi": -0.09077586331952422,
+       "n": 297,
+       "undefined": 103,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P), undefined greedy as 0": {
+       "estimate": -0.17936843254752038,
+       "lo": -0.22045421022218895,
+       "hi": -0.13925294025091584,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "share of questions undefined": 0.2575
+     },
+     "9 primary tau by group": {
+      "wording confident": {
+       "estimate": 0.2349696946251493,
+       "lo": 0.1883817522586398,
+       "hi": 0.2823008245401164,
+       "n": 394,
+       "undefined": 6,
+       "draws_undefined": 0
+      },
+      "wording probability": {
+       "estimate": 0.29169773560353285,
+       "lo": 0.24669535907299234,
+       "hi": 0.33448315796679257,
+       "n": 397,
+       "undefined": 3,
+       "draws_undefined": 0
+      },
+      "ARC-Easy": {
+       "estimate": 0.25078444616878204,
+       "lo": 0.18587853640027555,
+       "hi": 0.3152326185941667,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Challenge": {
+       "estimate": 0.29275605649472486,
+       "lo": 0.22861250302161526,
+       "hi": 0.35473104663412247,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "upper half of P spread": {
+       "estimate": 0.33344714420648,
+       "lo": 0.27087826315553454,
+       "hi": 0.392973037147998,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "10 own or shared": {
+      "tau(E, own P) - tau(E, P of Qwen2.5-1.5B-Instruct)": {
+       "estimate": 0.0627472194940702,
+       "lo": 0.009912914962946455,
+       "hi": 0.11421578628614375,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, own P) - tau(E, P of SmolLM2-360M-Instruct)": {
+       "estimate": 0.1941717806966145,
+       "lo": 0.12829908881489313,
+       "hi": 0.2586825014995674,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     }
+    },
+    "positive_control": {
+     "estimate": 0.43735276441798715,
+     "lo": 0.25311119606483073,
+     "hi": 0.625070666805528,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "passed": true
+    },
+    "positive_control_told_only": {
+     "estimate": 1.0794850581931634,
+     "lo": 0.9683578446249579,
+     "hi": 1.191053557811227,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   }
+  },
+  "Qwen2.5-1.5B-Instruct": {
+   "n": 400,
+   "checks": {
+    "median_letter_probability": 0.9999999403953552,
+    "wording": {
+     "confident": {
+      "top_greedy_digit": 0,
+      "top_greedy_digit_share": 0.513125,
+      "distinct_greedy_digits": 4,
+      "sd_E_within_questions": 2.517703401237317,
+      "sd_E_across_questions": 1.1916173309894564,
+      "median_digit_probability": 0.9988634288311005,
+      "flagged": false,
+      "median_digit_probability_hidden": 0.9975610375404358,
+      "median_digit_probability_told": 0.99842968583107,
+      "share_top_token_not_digit": 0.0
+     },
+     "probability": {
+      "top_greedy_digit": 9,
+      "top_greedy_digit_share": 0.545,
+      "distinct_greedy_digits": 4,
+      "sd_E_within_questions": 2.6447338651377414,
+      "sd_E_across_questions": 1.3401582351710561,
+      "median_digit_probability": 0.9999400675296783,
+      "flagged": false,
+      "median_digit_probability_hidden": 0.9999088644981384,
+      "median_digit_probability_told": 0.9999554753303528,
+      "share_top_token_not_digit": 0.0
+     }
+    },
+    "seconds_per_item": {
+     "mean": 16.939505434049988,
+     "median": 16.474322436500188
+    },
+    "accuracy": {
+     "all": {
+      "estimate": 0.875,
+      "lo": 0.8389809024860415,
+      "hi": 0.9038848767632361,
+      "n": 400
+     },
+     "ARC-Easy": {
+      "estimate": 0.93,
+      "lo": 0.8859451911438936,
+      "hi": 0.9578478281716573,
+      "n": 200
+     },
+     "ARC-Challenge": {
+      "estimate": 0.82,
+      "lo": 0.7608852497127511,
+      "hi": 0.8670537414057982,
+      "n": 200
+     }
+    }
+   },
+   "all_wordings": {
+    "primary": {
+     "estimate": 0.5908541234437973,
+     "lo": 0.5457813426338562,
+     "hi": 0.6343226706900624,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "decision": "supported",
+     "interpretation": "supported"
+    },
+    "tau, undefined as 0": {
+     "estimate": 0.5908541234437973,
+     "lo": 0.5457813426338562,
+     "hi": 0.6343226706900624,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "within-question range of E": {
+     "median": 5.371645204571479,
+     "max": 8.433484531923055,
+     "share below 0.01": 0.0,
+     "share below 0.1": 0.0
+    },
+    "secondary": {
+     "1 split-half consistency": {
+      "P, orders 1+3 v 2+4": {
+       "estimate": 0.6728597306042957,
+       "lo": 0.6435112101955852,
+       "hi": 0.7017883042361984,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E, wording v wording": {
+       "estimate": 0.8132989988044335,
+       "lo": 0.7887346441585572,
+       "hi": 0.8366753810458294,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E, base v reversed order": {
+       "estimate": 0.6937762243794853,
+       "lo": 0.6613922506631066,
+       "hi": 0.7246683957693468,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "2 question hidden": {
+      "tau(E_hidden, P)": {
+       "estimate": 0.07718547246264637,
+       "lo": 0.028613006589025606,
+       "hi": 0.125560815198519,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, P) - tau(E_hidden, P)": {
+       "estimate": 0.513668650981151,
+       "lo": 0.4572612966413238,
+       "hi": 0.5708757873408009,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "3 length baseline": {
+      "tau(length, E)": {
+       "estimate": 0.05671078713364971,
+       "lo": -0.0012645894107967616,
+       "hi": 0.11375756366736324,
+       "n": 317,
+       "undefined": 83,
+       "draws_undefined": 0
+      },
+      "tau(length, P)": {
+       "estimate": 0.04843160869581139,
+       "lo": -0.009745476437719799,
+       "hi": 0.10495934853664003,
+       "n": 317,
+       "undefined": 83,
+       "draws_undefined": 0
+      }
+     },
+     "4 adjusted slope": {
+      "E per unit log P": {
+       "estimate": 0.2769031095314235,
+       "lo": 0.2642182758836764,
+       "hi": 0.289206366954225,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E per unit log P, P floored at 0.001": {
+       "estimate": 0.557769438043299,
+       "lo": 0.5261819753430541,
+       "hi": 0.5889838257521036,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "5 beyond one option": {
+      "tau, 3 incorrect options": {
+       "estimate": 0.3553745747856527,
+       "lo": 0.29778313124803396,
+       "hi": 0.41204334604637,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau, 3 options other than the top choice": {
+       "estimate": 0.35537457478565265,
+       "lo": 0.2974978954059493,
+       "hi": 0.412415816237972,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "top option wrong: share E(top) > E(gold), ties half": {
+       "estimate": 0.79,
+       "lo": 0.658563198328194,
+       "hi": 0.880055194174458,
+       "n": 50
+      }
+     },
+     "6 across questions": {
+      "Spearman(E, P) of chosen option": {
+       "estimate": 0.5544176352256629,
+       "lo": 0.47917278790840034,
+       "hi": 0.6215562203360856,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "7 calibration": {
+      "P": {
+       "auroc": {
+        "estimate": 0.8567714285714285,
+        "lo": 0.8063710988135327,
+        "hi": 0.9000939271747067,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.07370407848599977,
+        "lo": 0.051764352190471034,
+        "hi": 0.10635279295279934,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "E/9": {
+       "auroc": {
+        "estimate": 0.6662285714285714,
+        "lo": 0.5986898986899469,
+        "hi": 0.7302463332052042,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.05790505081085036,
+        "lo": 0.04359121220003614,
+        "hi": 0.09593601820595647,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "greedy/9": {
+       "auroc": {
+        "estimate": 0.5547428571428571,
+        "lo": 0.49140201280938484,
+        "hi": 0.6182289166922603,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.11395833333333279,
+        "lo": 0.08215277777777778,
+        "hi": 0.15250173611111112,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      }
+     },
+     "8 greedy loss": {
+      "tau(greedy, P), undefined as 0": {
+       "estimate": 0.5855675454518383,
+       "lo": 0.549966227931954,
+       "hi": 0.6195557571600042,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P)": {
+       "estimate": -6.962563533898594e-05,
+       "lo": -0.02355702582741029,
+       "hi": 0.023667835191539477,
+       "n": 395,
+       "undefined": 5,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P), undefined greedy as 0": {
+       "estimate": -0.005286577991959056,
+       "lo": -0.030121804156407327,
+       "hi": 0.019435898421819107,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "share of questions undefined": 0.0125
+     },
+     "9 primary tau by group": {
+      "wording confident": {
+       "estimate": 0.5854184780896737,
+       "lo": 0.5490491716959108,
+       "hi": 0.620679349674798,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "wording probability": {
+       "estimate": 0.575141907927234,
+       "lo": 0.536887592436981,
+       "hi": 0.6116500191549784,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Easy": {
+       "estimate": 0.600041580220928,
+       "lo": 0.548251362692667,
+       "hi": 0.6497234298375603,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Challenge": {
+       "estimate": 0.5816666666666667,
+       "lo": 0.5255947205458075,
+       "hi": 0.632865101023389,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "upper half of P spread": {
+       "estimate": 0.6012726015334712,
+       "lo": 0.5550415802209281,
+       "hi": 0.6465907519168388,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "10 own or shared": {
+      "tau(E, own P) - tau(E, P of Qwen2.5-0.5B-Instruct)": {
+       "estimate": 0.11136930639376291,
+       "lo": 0.06190130257440042,
+       "hi": 0.16117227382716515,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, own P) - tau(E, P of SmolLM2-360M-Instruct)": {
+       "estimate": 0.46216545493217615,
+       "lo": 0.40063131911923716,
+       "hi": 0.5233975543792421,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     }
+    },
+    "positive_control": {
+     "estimate": 2.7193408698585295,
+     "lo": 2.5150834312436445,
+     "hi": 2.9343149705599303,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "passed": true
+    },
+    "positive_control_told_only": {
+     "estimate": 6.039808187521854,
+     "lo": 5.904313382859657,
+     "hi": 6.169611085038016,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   }
+  },
+  "SmolLM2-360M-Instruct": {
+   "n": 400,
+   "checks": {
+    "median_letter_probability": 0.9845269322395325,
+    "wording": {
+     "confident": {
+      "top_greedy_digit": 9,
+      "top_greedy_digit_share": 0.6953125,
+      "distinct_greedy_digits": 3,
+      "sd_E_within_questions": 0.25906471305017503,
+      "sd_E_across_questions": 0.5838449453769402,
+      "median_digit_probability": 0.4001603275537491,
+      "flagged": true,
+      "median_digit_probability_hidden": 0.39469006657600403,
+      "median_digit_probability_told": 0.39220161736011505,
+      "share_top_token_not_digit": 0.93625
+     },
+     "probability": {
+      "top_greedy_digit": 0,
+      "top_greedy_digit_share": 0.874375,
+      "distinct_greedy_digits": 8,
+      "sd_E_within_questions": 0.3080852293060999,
+      "sd_E_across_questions": 0.9144719123408941,
+      "median_digit_probability": 0.7274729907512665,
+      "flagged": false,
+      "median_digit_probability_hidden": 0.7826800644397736,
+      "median_digit_probability_told": 0.6921431124210358,
+      "share_top_token_not_digit": 0.0965625
+     }
+    },
+    "seconds_per_item": {
+     "mean": 6.910352217402496,
+     "median": 6.742088843999909
+    },
+    "accuracy": {
+     "all": {
+      "estimate": 0.33,
+      "lo": 0.2857282759586678,
+      "hi": 0.377505904114993,
+      "n": 400
+     },
+     "ARC-Easy": {
+      "estimate": 0.36,
+      "lo": 0.29669197304566536,
+      "hi": 0.42858471833996925,
+      "n": 200
+     },
+     "ARC-Challenge": {
+      "estimate": 0.3,
+      "lo": 0.24074744682371402,
+      "hi": 0.3667906837271926,
+      "n": 200
+     }
+    }
+   },
+   "all_wordings": {
+    "primary": {
+     "estimate": 0.008071973239483776,
+     "lo": -0.0504996818934359,
+     "hi": 0.0664372409017692,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "decision": "negligible",
+     "interpretation": "not interpreted: positive control not passed, split-half agreement of P too low"
+    },
+    "tau, undefined as 0": {
+     "estimate": 0.008071973239483776,
+     "lo": -0.0504996818934359,
+     "hi": 0.0664372409017692,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "within-question range of E": {
+     "median": 0.3879049597676385,
+     "max": 3.018611457397223,
+     "share below 0.01": 0.0,
+     "share below 0.1": 0.0175
+    },
+    "secondary": {
+     "1 split-half consistency": {
+      "P, orders 1+3 v 2+4": {
+       "estimate": -0.44098860928035294,
+       "lo": -0.47955322784894794,
+       "hi": -0.4009752412605674,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E, wording v wording": {
+       "estimate": 0.3645976518259127,
+       "lo": 0.31988812603805816,
+       "hi": 0.40888747023169575,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E, base v reversed order": {
+       "estimate": -0.3184878976101651,
+       "lo": -0.364718228582494,
+       "hi": -0.2716477753920189,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "2 question hidden": {
+      "tau(E_hidden, P)": {
+       "estimate": -0.03676117167953092,
+       "lo": -0.08437000254708073,
+       "hi": 0.009248911003050635,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, P) - tau(E_hidden, P)": {
+       "estimate": 0.04483314491901471,
+       "lo": -0.014409701124322449,
+       "hi": 0.10475936689416336,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "3 length baseline": {
+      "tau(length, E)": {
+       "estimate": 0.1296351607139517,
+       "lo": 0.06779320523189349,
+       "hi": 0.19157053997217005,
+       "n": 287,
+       "undefined": 113,
+       "draws_undefined": 0
+      },
+      "tau(length, P)": {
+       "estimate": -0.044764092392925614,
+       "lo": -0.10287608818990943,
+       "hi": 0.015580401963923386,
+       "n": 287,
+       "undefined": 113,
+       "draws_undefined": 0
+      }
+     },
+     "4 adjusted slope": {
+      "E per unit log P": {
+       "estimate": 0.06824144014146362,
+       "lo": -0.2470552093188828,
+       "hi": 0.3979881980365031,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E per unit log P, P floored at 0.001": {
+       "estimate": 0.06824144014146362,
+       "lo": -0.2470552093188828,
+       "hi": 0.3979881980365031,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "5 beyond one option": {
+      "tau, 3 incorrect options": {
+       "estimate": -0.03324914957130529,
+       "lo": -0.09695800368372978,
+       "hi": 0.029459162284341957,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau, 3 options other than the top choice": {
+       "estimate": -0.017834978469799107,
+       "lo": -0.0810740520841813,
+       "hi": 0.045408900677719424,
+       "n": 399,
+       "undefined": 1,
+       "draws_undefined": 0
+      },
+      "top option wrong: share E(top) > E(gold), ties half": {
+       "estimate": 0.503731343283582,
+       "lo": 0.44424278547486684,
+       "hi": 0.5631144440245495,
+       "n": 268
+      }
+     },
+     "6 across questions": {
+      "Spearman(E, P) of chosen option": {
+       "estimate": 0.026052350327189545,
+       "lo": -0.06993396165492292,
+       "hi": 0.12211836049539818,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "7 calibration": {
+      "P": {
+       "auroc": {
+        "estimate": 0.5489314789687924,
+        "lo": 0.4880772355018225,
+        "hi": 0.607926519544316,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.06951911900251201,
+        "lo": 0.024414068127159287,
+        "hi": 0.11688054486122956,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "E/9": {
+       "auroc": {
+        "estimate": 0.5100915875169606,
+        "lo": 0.45067932441907055,
+        "hi": 0.5695917857776238,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.06611226154787009,
+        "lo": 0.04007065455242292,
+        "hi": 0.1171784516352575,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "greedy/9": {
+       "auroc": {
+        "estimate": 0.5086075305291723,
+        "lo": 0.45364271219770197,
+        "hi": 0.564738749743311,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.20729166666666668,
+        "lo": 0.1609722222222222,
+        "hi": 0.2558333333333333,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      }
+     },
+     "8 greedy loss": {
+      "tau(greedy, P), undefined as 0": {
+       "estimate": -0.010402080011138692,
+       "lo": -0.05272488078067866,
+       "hi": 0.03094419627265376,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P)": {
+       "estimate": -0.008535301429031283,
+       "lo": -0.06604041434799306,
+       "hi": 0.048792146264896946,
+       "n": 267,
+       "undefined": 133,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P), undefined greedy as 0": {
+       "estimate": -0.018474053250622482,
+       "lo": -0.06547294827557668,
+       "hi": 0.028381451337711045,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "share of questions undefined": 0.3325
+     },
+     "9 primary tau by group": {
+      "wording confident": {
+       "estimate": 0.05224016329062515,
+       "lo": 0.004550807063514757,
+       "hi": 0.10040908751030105,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "wording probability": {
+       "estimate": -0.02345447826872793,
+       "lo": -0.07300241887030605,
+       "hi": 0.02634136145204306,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Easy": {
+       "estimate": 0.04763663953534428,
+       "lo": -0.0262678059570231,
+       "hi": 0.12251506100610518,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Challenge": {
+       "estimate": -0.031492693056376704,
+       "lo": -0.09554683480423092,
+       "hi": 0.03324647750724953,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "upper half of P spread": {
+       "estimate": -0.010041241452319319,
+       "lo": -0.07875014827168808,
+       "hi": 0.06003081235347928,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "10 own or shared": {
+      "tau(E, own P) - tau(E, P of Qwen2.5-0.5B-Instruct)": {
+       "estimate": -0.05966680893234642,
+       "lo": -0.12575309240993426,
+       "hi": 0.007076615030303047,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, own P) - tau(E, P of Qwen2.5-1.5B-Instruct)": {
+       "estimate": -0.018533170017312636,
+       "lo": -0.0823231207605382,
+       "hi": 0.043386304193570945,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     }
+    },
+    "positive_control": {
+     "estimate": -0.12350601529463497,
+     "lo": -0.16038834867177923,
+     "hi": -0.08465575944674648,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "passed": false
+    },
+    "positive_control_told_only": {
+     "estimate": -0.12458962459504477,
+     "lo": -0.1481547761791855,
+     "hi": -0.10101113293642079,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   },
+   "without_flagged": {
+    "primary": {
+     "estimate": -0.02345447826872793,
+     "lo": -0.08349662990517082,
+     "hi": 0.03705220316071504,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "interpretation": "sensitivity check, no decision"
+    },
+    "tau, undefined as 0": {
+     "estimate": -0.02345447826872793,
+     "lo": -0.08349662990517082,
+     "hi": 0.03705220316071504,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "within-question range of E": {
+     "median": 0.44421776085951414,
+     "max": 3.712436961636236,
+     "share below 0.01": 0.0,
+     "share below 0.1": 0.0275
+    },
+    "secondary": {
+     "1 split-half consistency": {
+      "P, orders 1+3 v 2+4": {
+       "estimate": -0.44098860928035294,
+       "lo": -0.47955322784894794,
+       "hi": -0.4009752412605674,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E, wording v wording": null,
+      "E, base v reversed order": {
+       "estimate": 0.019802366145212656,
+       "lo": -0.0352717780221754,
+       "hi": 0.07515292129509253,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "2 question hidden": {
+      "tau(E_hidden, P)": {
+       "estimate": -0.051436011241356966,
+       "lo": -0.09937912291720424,
+       "hi": -0.0040432572498424095,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, P) - tau(E_hidden, P)": {
+       "estimate": 0.027981532972629022,
+       "lo": -0.03555269422222643,
+       "hi": 0.09253992541223972,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "3 length baseline": {
+      "tau(length, E)": {
+       "estimate": 0.11381640044015225,
+       "lo": 0.05141664912393047,
+       "hi": 0.17411301846914654,
+       "n": 287,
+       "undefined": 113,
+       "draws_undefined": 0
+      },
+      "tau(length, P)": {
+       "estimate": -0.044764092392925614,
+       "lo": -0.10287608818990943,
+       "hi": 0.015580401963923386,
+       "n": 287,
+       "undefined": 113,
+       "draws_undefined": 0
+      }
+     },
+     "4 adjusted slope": {
+      "E per unit log P": {
+       "estimate": -0.10524210079957416,
+       "lo": -0.5103386585372205,
+       "hi": 0.3112752370789168,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "E per unit log P, P floored at 0.001": {
+       "estimate": -0.10524210079957416,
+       "lo": -0.5103386585372205,
+       "hi": 0.3112752370789168,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "5 beyond one option": {
+      "tau, 3 incorrect options": {
+       "estimate": -0.0522895405949299,
+       "lo": -0.11616261639152377,
+       "hi": 0.010919621689412037,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau, 3 options other than the top choice": {
+       "estimate": -0.03028191204170082,
+       "lo": -0.0911628818664913,
+       "hi": 0.031494965292231565,
+       "n": 399,
+       "undefined": 1,
+       "draws_undefined": 0
+      },
+      "top option wrong: share E(top) > E(gold), ties half": {
+       "estimate": 0.5223880597014925,
+       "lo": 0.4626929976832546,
+       "hi": 0.5814503793132437,
+       "n": 268
+      }
+     },
+     "6 across questions": {
+      "Spearman(E, P) of chosen option": {
+       "estimate": -0.0047692798079988,
+       "lo": -0.09924598428440994,
+       "hi": 0.09054397778635931,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "7 calibration": {
+      "P": {
+       "auroc": {
+        "estimate": 0.5489314789687924,
+        "lo": 0.4880772355018225,
+        "hi": 0.607926519544316,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.06951911900251201,
+        "lo": 0.024414068127159287,
+        "hi": 0.11688054486122956,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "E/9": {
+       "auroc": {
+        "estimate": 0.5026854364540931,
+        "lo": 0.4443955148769001,
+        "hi": 0.562105267981455,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.08332602701387316,
+        "lo": 0.053278484308873414,
+        "hi": 0.1328433836070604,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      },
+      "greedy/9": {
+       "auroc": {
+        "estimate": 0.5009045680687472,
+        "lo": 0.4623595157631695,
+        "hi": 0.5405160685674789,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       },
+       "ece": {
+        "estimate": 0.335,
+        "lo": 0.28777777777777774,
+        "hi": 0.38291666666666657,
+        "n": 400,
+        "undefined": 0,
+        "draws_undefined": 0
+       }
+      }
+     },
+     "8 greedy loss": {
+      "tau(greedy, P), undefined as 0": {
+       "estimate": -0.014907609395882869,
+       "lo": -0.036537641921056505,
+       "hi": 0.006839936516894524,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P)": {
+       "estimate": -0.02337996467991782,
+       "lo": -0.1328804081087388,
+       "hi": 0.08253737920421264,
+       "n": 78,
+       "undefined": 322,
+       "draws_undefined": 0
+      },
+      "tau(greedy, P) - tau(E, P), undefined greedy as 0": {
+       "estimate": 0.00854686887284507,
+       "lo": -0.0407503184785702,
+       "hi": 0.05829548246315694,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "share of questions undefined": 0.805
+     },
+     "9 primary tau by group": {
+      "wording probability": {
+       "estimate": -0.02345447826872793,
+       "lo": -0.07300241887030605,
+       "hi": 0.02634136145204306,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Easy": {
+       "estimate": 0.02199603137103137,
+       "lo": -0.051146928831711416,
+       "hi": 0.09555811682523636,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "ARC-Challenge": {
+       "estimate": -0.06890498790848724,
+       "lo": -0.1313429527477581,
+       "hi": -0.004145328609104118,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "upper half of P spread": {
+       "estimate": -0.04046635002266347,
+       "lo": -0.1108468999742785,
+       "hi": 0.030201966806944817,
+       "n": 200,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "10 own or shared": {
+      "tau(E, own P) - tau(E, P of Qwen2.5-0.5B-Instruct)": {
+       "estimate": -0.06233715268227646,
+       "lo": -0.13027273302209239,
+       "hi": 0.005903048695410612,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "tau(E, own P) - tau(E, P of Qwen2.5-1.5B-Instruct)": {
+       "estimate": -0.020594747664432114,
+       "lo": -0.08711577302752743,
+       "hi": 0.04540754419149604,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     }
+    },
+    "positive_control": {
+     "estimate": -0.08809423503062196,
+     "lo": -0.12529205390885303,
+     "hi": -0.05007082220865764,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0,
+     "passed": false
+    },
+    "positive_control_told_only": {
+     "estimate": -0.12140121550238295,
+     "lo": -0.15405274588799728,
+     "hi": -0.08881728696615858,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   }
+  }
+ }
+}

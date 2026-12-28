@@ -1,0 +1,27 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{6.4cm}lll@{}}
+\toprule
+ & SmolLM2-360M & Qwen2.5-0.5B & Qwen2.5-1.5B \\
+\midrule
+Accuracy & 0.33 [0.29, 0.38] & 0.67 [0.63, 0.72] & 0.88 [0.84, 0.90] \\
+Control passed & no & yes & yes \\
+Change in gap when the answer is stated (digits) & $-0.12$ [$-0.16$, $-0.08$] & 0.44 [0.25, 0.63] & 2.72 [2.52, 2.93] \\
+Gap itself, with the answer stated (digits) & $-0.12$ [$-0.15$, $-0.10$] & 1.08 [0.97, 1.19] & 6.04 [5.90, 6.17] \\
+\midrule
+\textbf{Tau of $E$ with $P$} (98.33\% interval) & 0.01 [$-0.05$, 0.07] & 0.27 [0.22, 0.33] & 0.59 [0.55, 0.63] \\
+Decision & not interpreted & supported & supported \\
+\midrule
+Tau, 3 incorrect options & $-0.03$ [$-0.10$, 0.03] & 0.18 [0.12, 0.24] & 0.36 [0.30, 0.41] \\
+Tau, 3 options other than the top choice & $-0.02$ [$-0.08$, 0.05] & 0.15 [0.09, 0.21] & 0.36 [0.30, 0.41] \\
+\midrule
+Tau of $E$ with $P$ of SmolLM2-360M$^\dagger$ & (own $P$) & 0.08 [0.03, 0.13] & 0.13 [0.08, 0.18] \\
+Tau of $E$ with $P$ of Qwen2.5-0.5B$^\dagger$ & 0.07 [0.02, 0.12] & (own $P$) & 0.48 [0.44, 0.52] \\
+Tau of $E$ with $P$ of Qwen2.5-1.5B$^\dagger$ & 0.03 [$-0.02$, 0.08] & 0.21 [0.16, 0.26] & (own $P$) \\
+Own $P$ minus $P$ of SmolLM2-360M & -- & 0.19 [0.13, 0.26] & 0.46 [0.40, 0.52] \\
+Own $P$ minus $P$ of Qwen2.5-0.5B & $-0.06$ [$-0.13$, 0.01] & -- & 0.11 [0.06, 0.16] \\
+Own $P$ minus $P$ of Qwen2.5-1.5B & $-0.02$ [$-0.08$, 0.04] & 0.06 [0.01, 0.11] & -- \\
+\midrule
+Range of $E$ in a question (digits), median & 0.39 & 1.91 & 5.37 \\
+Tau of greedy digit with $P$, undefined as 0 & $-0.01$ [$-0.05$, 0.03] & 0.09 [0.05, 0.13] & 0.59 [0.55, 0.62] \\
+Share of questions, greedy tau undefined & 0.33 & 0.26 & 0.01 \\
+\bottomrule
+\end{tabular}

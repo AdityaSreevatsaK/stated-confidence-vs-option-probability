@@ -1,0 +1,8 @@
+# Written by reproduce.py
+rerun*/
+# Python
+__pycache__/
+.venv/
+# Model files are downloaded, only their SOURCE.txt is kept here
+models/*-Instruct/*
+!models/*-Instruct/SOURCE.txt

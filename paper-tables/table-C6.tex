@@ -1,0 +1,11 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.7cm}ll>{\raggedright\arraybackslash}p{1.1cm}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{2.5cm}@{}}
+\toprule
+Model & Gap, with list & Gap, no list & Letter share & Accuracy, ARC & Accuracy, MMLU & Outcome \\
+\midrule
+SmolLM2-1.7B & 1.26 [1.09, 1.44] & 1.51 [1.36, 1.66] & 0.33 & 78\% & 50\% & removed: control \\
+OLMo-2-0425-1B & 1.22 [1.07, 1.37] & 1.09 [0.95, 1.24] & 0.66 & 58\% & 43\% & removed: control, letters \\
+Falcon3-1B & 2.83 [2.46, 3.21] & 2.96 [2.57, 3.34] & 0.12 & 78\% & 50\% & removed: control \\
+Qwen2.5-0.5B & 1.36 [1.08, 1.66] & 2.18 [1.84, 2.54] & 0.24 & 70\% & 45\% & comparison; below the limit \\
+Qwen2.5-1.5B & 5.20 [4.80, 5.57] & 5.34 [4.91, 5.76] & 0.01 & 90\% & 40\% & comparison; passes \\
+\bottomrule
+\end{tabular}

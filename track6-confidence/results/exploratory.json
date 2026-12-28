@@ -1,0 +1,273 @@
+{
+ "note": "exploratory, chosen after the results were seen",
+ "Qwen2.5-0.5B-Instruct": {
+  "top choice correct: tau over the 3 other options": {
+   "estimate": 0.11499127505716568,
+   "lo": 0.043120147423956263,
+   "hi": 0.18755223723196698,
+   "n": 269,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "top choice wrong: tau over the 3 options other than the top choice": {
+   "estimate": 0.20865139949109415,
+   "lo": 0.10687022900763357,
+   "hi": 0.31043256997455476,
+   "n": 131,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "mean probability of letters A-D": [
+   0.13565872184324868,
+   0.30963120442146563,
+   0.3489279848967315,
+   0.2057820888385542
+  ],
+  "share of prompts whose top letter is A-D": [
+   0.12375,
+   0.316875,
+   0.373125,
+   0.18625
+  ],
+  "split-half tau of P": {
+   "estimate": 0.5045643546458763,
+   "lo": 0.46394884398960484,
+   "hi": 0.5435131986354812,
+   "n": 400,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "split-half tau of P, mean letter effect removed": {
+   "estimate": 0.5592462042625086,
+   "lo": 0.5198191857634792,
+   "hi": 0.5975820457884994,
+   "n": 400,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "accuracy, mean letter effect removed": {
+   "estimate": 0.675,
+   "lo": 0.6276239644145414,
+   "hi": 0.7190467325684549,
+   "n": 400
+  },
+  "one prompt, most likely digit: tau with P, undefined as 0": {
+   "confident, base": {
+    "estimate": 0.03524565536534482,
+    "lo": 0.0054603688218178474,
+    "hi": 0.06547158133604702,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.675
+   },
+   "confident, rev": {
+    "estimate": 0.05136502130469753,
+    "lo": 0.025731408440734415,
+    "hi": 0.07702859081436633,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.7
+   },
+   "probability, base": {
+    "estimate": 0.03672511706932359,
+    "lo": -0.002831246170059655,
+    "hi": 0.0759393521025449,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.395
+   },
+   "probability, rev": {
+    "estimate": 0.059004513851560726,
+    "lo": 0.020488899341071128,
+    "hi": 0.09762718543983397,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.385
+   }
+  }
+ },
+ "Qwen2.5-1.5B-Instruct": {
+  "top choice correct: tau over the 3 other options": {
+   "estimate": 0.3199037899862537,
+   "lo": 0.2566185616597935,
+   "hi": 0.38181095714135926,
+   "n": 350,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "top choice wrong: tau over the 3 options other than the top choice": {
+   "estimate": 0.6036700683814454,
+   "lo": 0.47033673504811213,
+   "hi": 0.7333333333333333,
+   "n": 50,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "mean probability of letters A-D": [
+   0.25922246429528334,
+   0.23598896433467512,
+   0.2543649108773815,
+   0.25042366049266
+  ],
+  "share of prompts whose top letter is A-D": [
+   0.258125,
+   0.235,
+   0.255,
+   0.251875
+  ],
+  "split-half tau of P": {
+   "estimate": 0.6728597306042957,
+   "lo": 0.6435112101955852,
+   "hi": 0.7017883042361984,
+   "n": 400,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "split-half tau of P, mean letter effect removed": {
+   "estimate": 0.6426211178167699,
+   "lo": 0.6126205980640084,
+   "hi": 0.672244739700786,
+   "n": 400,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "accuracy, mean letter effect removed": {
+   "estimate": 0.875,
+   "lo": 0.8389809024860415,
+   "hi": 0.9038848767632361,
+   "n": 400
+  },
+  "one prompt, most likely digit: tau with P, undefined as 0": {
+   "confident, base": {
+    "estimate": 0.5512296213811647,
+    "lo": 0.5171314884044662,
+    "hi": 0.5834609126417232,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.0925
+   },
+   "confident, rev": {
+    "estimate": 0.5489466078229284,
+    "lo": 0.5139869019234348,
+    "hi": 0.5827345126158526,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.09
+   },
+   "probability, base": {
+    "estimate": 0.44769612545532866,
+    "lo": 0.4096261521926094,
+    "hi": 0.48424591246696924,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.1425
+   },
+   "probability, rev": {
+    "estimate": 0.450238507347308,
+    "lo": 0.4102081653624512,
+    "hi": 0.48783831745306344,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.15
+   }
+  }
+ },
+ "SmolLM2-360M-Instruct": {
+  "top choice correct: tau over the 3 other options": {
+   "estimate": -0.03143810541106864,
+   "lo": -0.14003671911238588,
+   "hi": 0.07462250064953743,
+   "n": 132,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "top choice wrong: tau over the 3 options other than the top choice": {
+   "estimate": -0.01110983706063216,
+   "lo": -0.08884638109437773,
+   "hi": 0.06896859763583779,
+   "n": 267,
+   "undefined": 1,
+   "draws_undefined": 0
+  },
+  "mean probability of letters A-D": [
+   0.22183363256304994,
+   0.21064647954235738,
+   0.29008130408000077,
+   0.2774385838145919
+  ],
+  "share of prompts whose top letter is A-D": [
+   0.143125,
+   0.091875,
+   0.450625,
+   0.314375
+  ],
+  "split-half tau of P": {
+   "estimate": -0.44098860928035294,
+   "lo": -0.47955322784894794,
+   "hi": -0.4009752412605674,
+   "n": 400,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "split-half tau of P, mean letter effect removed": {
+   "estimate": -0.4555016385315298,
+   "lo": -0.49659489451561467,
+   "hi": -0.4138729292397771,
+   "n": 400,
+   "undefined": 0,
+   "draws_undefined": 0
+  },
+  "accuracy, mean letter effect removed": {
+   "estimate": 0.335,
+   "lo": 0.2905090814305538,
+   "hi": 0.38262997569976404,
+   "n": 400
+  },
+  "one prompt, most likely digit: tau with P, undefined as 0": {
+   "confident, base": {
+    "estimate": -0.010356644414928291,
+    "lo": -0.04820203968767048,
+    "hi": 0.027327897179359014,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.4975
+   },
+   "confident, rev": {
+    "estimate": 0.020293310455207506,
+    "lo": -0.014380774624962468,
+    "hi": 0.055315753828352306,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.5125
+   },
+   "probability, base": {
+    "estimate": -0.007466045833818404,
+    "lo": -0.02537969991749263,
+    "hi": 0.010115928031867826,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.8575
+   },
+   "probability, rev": {
+    "estimate": -0.010903830448015543,
+    "lo": -0.030643817667244312,
+    "hi": 0.009267481751158902,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "share undefined": 0.8525
+   }
+  }
+ }
+}

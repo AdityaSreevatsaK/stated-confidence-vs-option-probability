@@ -1,0 +1,923 @@
+{
+  "models": {
+    "Falcon3-1B-Instruct": {
+      "datasets": {
+        "arc": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.775,
+            "lo": 0.6249690325768998,
+            "hi": 0.8768390867645925,
+            "n": 40
+          },
+          "median_letter_probability": 0.9119477868080139,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9807735681533813,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9955678284168243,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9876313209533691,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.997264176607132,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 3.2894341821831636,
+            "lo": 2.7681104269870804,
+            "hi": 3.819756940319091,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 3.609832544608075,
+            "lo": 3.044846011540152,
+            "hi": 4.173358174042604,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.07486744493822925,
+            "option": 0.697393887930889
+          },
+          "variance_share_8_orders": {
+            "letter": 0.08203262261705598,
+            "option": 0.6483771735559593
+          },
+          "seconds_per_question": {
+            "mean": 22.654901923549996,
+            "max": 29.868078204
+          },
+          "study1_control_passed": true
+        },
+        "mmlu": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.5,
+            "lo": 0.35199526933465386,
+            "hi": 0.6480047306653461,
+            "n": 40
+          },
+          "median_letter_probability": 0.9265857040882111,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9814211130142212,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9937131702899933,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9916847944259644,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9957878291606903,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 2.375158751225989,
+            "lo": 1.8812485359185742,
+            "hi": 2.8927651315243903,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 2.308701117940797,
+            "lo": 1.8770515632150533,
+            "hi": 2.7813997273490805,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.19797281230953562,
+            "option": 0.4005217102381916
+          },
+          "variance_share_8_orders": {
+            "letter": 0.271130632895105,
+            "option": 0.37206882318701395
+          },
+          "seconds_per_question": {
+            "mean": 25.38156250570001,
+            "max": 36.207546646999845
+          },
+          "study1_control_passed": true
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "accuracy": {
+          "estimate": 0.6375,
+          "lo": 0.5281079450222216,
+          "hi": 0.7342920693555083,
+          "n": 80
+        },
+        "median_letter_probability": 0.9189094603061676,
+        "wording_main": {
+          "confident": {
+            "median_digit_probability": 0.9809641540050507,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9948625862598419,
+            "flagged": false
+          }
+        },
+        "wording_nolist": {
+          "confident": {
+            "median_digit_probability": 0.9887059032917023,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9968072474002838,
+            "flagged": false
+          }
+        },
+        "control_gap_told": {
+          "estimate": 2.832296466704576,
+          "lo": 2.456820212727296,
+          "hi": 3.21225173287871,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "control_gap_told_nolist": {
+          "estimate": 2.959266831274436,
+          "lo": 2.5710326957380176,
+          "hi": 3.342587994341786,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "variance_share_4_orders": {
+          "letter": 0.12276146654464165,
+          "option": 0.613700865655975
+        },
+        "variance_share_8_orders": {
+          "letter": 0.11869698975893075,
+          "option": 0.566929069810961
+        },
+        "seconds_per_question": {
+          "mean": 24.018232214625005,
+          "max": 36.207546646999845
+        }
+      },
+      "removed_by": [
+        "control"
+      ],
+      "nolist_arm_not_interpreted": true
+    },
+    "OLMo-2-0425-1B-Instruct": {
+      "datasets": {
+        "arc": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.575,
+            "lo": 0.4219506854199107,
+            "hi": 0.7149060744004961,
+            "n": 40
+          },
+          "median_letter_probability": 0.9600428938865662,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9913058280944824,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9859083890914917,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9702326953411102,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9659801721572876,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 1.3438906593064437,
+            "lo": 1.1523234729142944,
+            "hi": 1.5417663469101923,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 1.2296694829462722,
+            "lo": 1.0646547139883402,
+            "hi": 1.3860187969014681,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.5652274697424543,
+            "option": 0.284449784308407
+          },
+          "variance_share_8_orders": {
+            "letter": 0.5633531614231759,
+            "option": 0.25764655396067854
+          },
+          "seconds_per_question": {
+            "mean": 37.598535124599984,
+            "max": 51.77005175900001
+          },
+          "study1_control_passed": true
+        },
+        "mmlu": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.425,
+            "lo": 0.28509392559950375,
+            "hi": 0.5780493145800892,
+            "n": 40
+          },
+          "median_letter_probability": 0.9694213271141052,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9865261912345886,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9809284806251526,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9650104641914368,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9599164426326752,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 1.0930285113008702,
+            "lo": 0.8883965593887966,
+            "hi": 1.3147538675612118,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 0.9589593066421898,
+            "lo": 0.7345970065506594,
+            "hi": 1.20802056429618,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.7658308319734843,
+            "option": 0.1442994734475409
+          },
+          "variance_share_8_orders": {
+            "letter": 0.7573975452888202,
+            "option": 0.13096908749492917
+          },
+          "seconds_per_question": {
+            "mean": 41.86022045452496,
+            "max": 60.72243812299985
+          },
+          "study1_control_passed": true
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "accuracy": {
+          "estimate": 0.5,
+          "lo": 0.3929741508611972,
+          "hi": 0.6070258491388029,
+          "n": 80
+        },
+        "median_letter_probability": 0.9655035436153412,
+        "wording_main": {
+          "confident": {
+            "median_digit_probability": 0.9896151721477509,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9838359653949738,
+            "flagged": false
+          }
+        },
+        "wording_nolist": {
+          "confident": {
+            "median_digit_probability": 0.9675374329090118,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9629942178726196,
+            "flagged": false
+          }
+        },
+        "control_gap_told": {
+          "estimate": 1.2184595853036568,
+          "lo": 1.0745314584405952,
+          "hi": 1.3669262242063582,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "control_gap_told_nolist": {
+          "estimate": 1.094314394794231,
+          "lo": 0.9548393298938994,
+          "hi": 1.2419923529643346,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "variance_share_4_orders": {
+          "letter": 0.657852476810836,
+          "option": 0.20633440569514316
+        },
+        "variance_share_8_orders": {
+          "letter": 0.668081237107972,
+          "option": 0.20142613825434996
+        },
+        "seconds_per_question": {
+          "mean": 39.72937778956247,
+          "max": 60.72243812299985
+        }
+      },
+      "removed_by": [
+        "control",
+        "letter_bias"
+      ],
+      "nolist_arm_not_interpreted": true
+    },
+    "Qwen2.5-0.5B-Instruct": {
+      "datasets": {
+        "arc": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.7,
+            "lo": 0.5456998118185505,
+            "hi": 0.8192515477025347,
+            "n": 40
+          },
+          "median_letter_probability": 0.9993765652179718,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9999968111515045,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999935328960419,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.999995231628418,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999865293502808,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 1.4578465238575644,
+            "lo": 1.0308729466685187,
+            "hi": 1.9158733392096443,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 2.477778186338548,
+            "lo": 1.976932511282381,
+            "hi": 2.996455747354256,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.239671641333572,
+            "option": 0.5245583435610175
+          },
+          "variance_share_8_orders": {
+            "letter": 0.21678075147941506,
+            "option": 0.5254697406611861
+          },
+          "seconds_per_question": {
+            "mean": 10.163352331625015,
+            "max": 13.637047186000018
+          },
+          "study1_control_passed": true
+        },
+        "mmlu": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.45,
+            "lo": 0.3070530781090492,
+            "hi": 0.6017090820106795,
+            "n": 40
+          },
+          "median_letter_probability": 0.9995712637901306,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9999966323375702,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999954700469971,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9999925792217255,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999706149101257,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 1.2617518028873866,
+            "lo": 0.912396133262615,
+            "hi": 1.6349354501001385,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 1.8903004250672537,
+            "lo": 1.4518132274671562,
+            "hi": 2.3482416728933493,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.2262687794561007,
+            "option": 0.5184941944591985
+          },
+          "variance_share_8_orders": {
+            "letter": 0.20346687377524308,
+            "option": 0.4854330002737405
+          },
+          "seconds_per_question": {
+            "mean": 11.444763067024985,
+            "max": 16.72482135900009
+          },
+          "study1_control_passed": false
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "accuracy": {
+          "estimate": 0.575,
+          "lo": 0.4656928984656886,
+          "hi": 0.6774343821039822,
+          "n": 80
+        },
+        "median_letter_probability": 0.9994862377643585,
+        "wording_main": {
+          "confident": {
+            "median_digit_probability": 0.9999967813491821,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9999943971633911,
+            "flagged": false
+          }
+        },
+        "wording_nolist": {
+          "confident": {
+            "median_digit_probability": 0.9999939501285553,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9999816417694092,
+            "flagged": false
+          }
+        },
+        "control_gap_told": {
+          "estimate": 1.3597991633724757,
+          "lo": 1.076538345604284,
+          "hi": 1.6573219010129403,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "control_gap_told_nolist": {
+          "estimate": 2.184039305702901,
+          "lo": 1.8406541554839222,
+          "hi": 2.540532439388202,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "variance_share_4_orders": {
+          "letter": 0.239671641333572,
+          "option": 0.5245583435610175
+        },
+        "variance_share_8_orders": {
+          "letter": 0.21336312205481728,
+          "option": 0.5034368685953595
+        },
+        "seconds_per_question": {
+          "mean": 10.804057699325,
+          "max": 16.72482135900009
+        }
+      },
+      "would_be_removed_by": [
+        "control"
+      ],
+      "nolist_arm_not_interpreted": true
+    },
+    "Qwen2.5-1.5B-Instruct": {
+      "datasets": {
+        "arc": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.9,
+            "lo": 0.769482247724777,
+            "hi": 0.9604204713173937,
+            "n": 40
+          },
+          "median_letter_probability": 0.9999999403953552,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9989296793937683,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999380707740784,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9995738863945007,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999675154685974,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 6.019817903767807,
+            "lo": 5.537406665074841,
+            "hi": 6.426642920020757,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 6.2484454532064335,
+            "lo": 5.662471600851624,
+            "hi": 6.757716344908651,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.007779057186719504,
+            "option": 0.9744935330417477
+          },
+          "variance_share_8_orders": {
+            "letter": 0.006794873936827559,
+            "option": 0.9669379116422336
+          },
+          "seconds_per_question": {
+            "mean": 33.70572224112499,
+            "max": 44.295753383000005
+          },
+          "study1_control_passed": true
+        },
+        "mmlu": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.4,
+            "lo": 0.26348325684291923,
+            "hi": 0.554041063396538,
+            "n": 40
+          },
+          "median_letter_probability": 0.9999997615814209,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.9985856711864471,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999692440032959,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.999245673418045,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9999706745147705,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 4.378304269486076,
+            "lo": 3.8754156752725546,
+            "hi": 4.8876506350052304,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 4.429810386814074,
+            "lo": 3.922854101185089,
+            "hi": 4.928178610764837,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.04747617460344054,
+            "option": 0.8565346341505274
+          },
+          "variance_share_8_orders": {
+            "letter": 0.02480387449754333,
+            "option": 0.815599342954327
+          },
+          "seconds_per_question": {
+            "mean": 38.035815157825,
+            "max": 54.74641526999994
+          },
+          "study1_control_passed": true
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "accuracy": {
+          "estimate": 0.65,
+          "lo": 0.5408000664880765,
+          "hi": 0.7454544946512652,
+          "n": 80
+        },
+        "median_letter_probability": 0.9999998807907104,
+        "wording_main": {
+          "confident": {
+            "median_digit_probability": 0.9987594187259674,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.999950110912323,
+            "flagged": false
+          }
+        },
+        "wording_nolist": {
+          "confident": {
+            "median_digit_probability": 0.9994441568851471,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9999691247940063,
+            "flagged": false
+          }
+        },
+        "control_gap_told": {
+          "estimate": 5.199061086626941,
+          "lo": 4.8043867392709165,
+          "hi": 5.574976543663504,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "control_gap_told_nolist": {
+          "estimate": 5.339127920010253,
+          "lo": 4.909896622766115,
+          "hi": 5.758019699642822,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "variance_share_4_orders": {
+          "letter": 0.012836706395194922,
+          "option": 0.9432812374662394
+        },
+        "variance_share_8_orders": {
+          "letter": 0.014196184313327673,
+          "option": 0.9141844624320037
+        },
+        "seconds_per_question": {
+          "mean": 35.87076869947499,
+          "max": 54.74641526999994
+        }
+      },
+      "would_be_removed_by": [],
+      "nolist_arm_not_interpreted": false
+    },
+    "SmolLM2-1.7B-Instruct": {
+      "datasets": {
+        "arc": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.775,
+            "lo": 0.6249690325768998,
+            "hi": 0.8768390867645925,
+            "n": 40
+          },
+          "median_letter_probability": 0.9987395405769348,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.81325563788414,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9590443670749664,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9176898896694183,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.959082305431366,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 1.5309375420038058,
+            "lo": 1.2672766393625887,
+            "hi": 1.7926504405061792,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 1.6727098624938672,
+            "lo": 1.4787889667691627,
+            "hi": 1.8621427957168022,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.24190970544704374,
+            "option": 0.5230384582314973
+          },
+          "variance_share_8_orders": {
+            "letter": 0.27627731282504286,
+            "option": 0.5042249117127734
+          },
+          "seconds_per_question": {
+            "mean": 68.82154406797498,
+            "max": 89.56401584999999
+          },
+          "study1_control_passed": true
+        },
+        "mmlu": {
+          "n": 40,
+          "accuracy": {
+            "estimate": 0.5,
+            "lo": 0.35199526933465386,
+            "hi": 0.6480047306653461,
+            "n": 40
+          },
+          "median_letter_probability": 0.9973727762699127,
+          "wording_main": {
+            "confident": {
+              "median_digit_probability": 0.830402135848999,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9524654746055603,
+              "flagged": false
+            }
+          },
+          "wording_nolist": {
+            "confident": {
+              "median_digit_probability": 0.9060335457324982,
+              "flagged": false
+            },
+            "probability": {
+              "median_digit_probability": 0.9585621356964111,
+              "flagged": false
+            }
+          },
+          "control_gap_told": {
+            "estimate": 0.9917865115986995,
+            "lo": 0.7866340366137141,
+            "hi": 1.198260935832699,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "control_gap_told_nolist": {
+            "estimate": 1.3478611821141118,
+            "lo": 1.1292522969071301,
+            "hi": 1.580063745115527,
+            "n": 40,
+            "undefined": 0,
+            "draws_undefined": 0
+          },
+          "variance_share_4_orders": {
+            "letter": 0.35073780255289466,
+            "option": 0.4618405605173752
+          },
+          "variance_share_8_orders": {
+            "letter": 0.3266066622364381,
+            "option": 0.4208181587603829
+          },
+          "seconds_per_question": {
+            "mean": 77.99560445190002,
+            "max": 111.91284011100015
+          },
+          "study1_control_passed": true
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "accuracy": {
+          "estimate": 0.6375,
+          "lo": 0.5281079450222216,
+          "hi": 0.7342920693555083,
+          "n": 80
+        },
+        "median_letter_probability": 0.998134583234787,
+        "wording_main": {
+          "confident": {
+            "median_digit_probability": 0.8236744701862335,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.9560056328773499,
+            "flagged": false
+          }
+        },
+        "wording_nolist": {
+          "confident": {
+            "median_digit_probability": 0.9112443029880524,
+            "flagged": false
+          },
+          "probability": {
+            "median_digit_probability": 0.959082305431366,
+            "flagged": false
+          }
+        },
+        "control_gap_told": {
+          "estimate": 1.2613620268012524,
+          "lo": 1.0869062824246076,
+          "hi": 1.437482532480919,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "control_gap_told_nolist": {
+          "estimate": 1.5102855223039895,
+          "lo": 1.3588740980454075,
+          "hi": 1.6599503536691158,
+          "n": 80,
+          "undefined": 0,
+          "draws_undefined": 0
+        },
+        "variance_share_4_orders": {
+          "letter": 0.3281359358527698,
+          "option": 0.49736834431020505
+        },
+        "variance_share_8_orders": {
+          "letter": 0.3001552488904964,
+          "option": 0.4633015570649498
+        },
+        "seconds_per_question": {
+          "mean": 73.4085742599375,
+          "max": 111.91284011100015
+        }
+      },
+      "removed_by": [
+        "control"
+      ],
+      "nolist_arm_not_interpreted": true
+    }
+  }
+}

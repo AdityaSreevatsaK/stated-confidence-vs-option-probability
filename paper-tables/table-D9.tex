@@ -1,0 +1,47 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{8cm}ll@{}}
+\toprule
+ & ARC & MMLU \\
+\midrule
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{Primary analysis}} \\
+Tau, no list, undefined as 0 (97.5\% interval) & 0.586 [0.541, 0.629] & 0.436 [0.379, 0.491] \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{1. List arm}} \\
+Tau with list, base order only & 0.540 [0.500, 0.580] & 0.439 [0.390, 0.488] \\
+Tau with list, reversed order only & 0.563 [0.524, 0.601] & 0.455 [0.408, 0.501] \\
+Mean of these two taus minus tau with no list & $-0.034$ [$-0.063$, $-0.006$] & 0.011 [$-0.029$, 0.051] \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{2. Own or shared}} \\
+Tau of $E$, no list, with own $P$ (95\% interval) & 0.586 [0.546, 0.624] & 0.436 [0.387, 0.483] \\
+Split-half tau of $P$ of Qwen2.5-0.5B & 0.620 [0.587, 0.652] & 0.593 [0.557, 0.627] \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{3. Beyond one favoured option}} \\
+Tau, with list, 3 incorrect options & 0.379 [0.322, 0.435] & 0.431 [0.374, 0.489] \\
+Tau, with list, 3 options other than the top choice & 0.359 [0.303, 0.417] & 0.372 [0.311, 0.431] \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{4. By top choice, no list (planned for MMLU only)}} \\
+Top choice right: tau, 4 options & -- & 0.502 [0.437, 0.564] \\
+\quad questions used & -- & 231 \\
+Top choice right: tau, 3 options other than the top choice & -- & 0.343 [0.265, 0.418] \\
+\quad questions used & -- & 231 \\
+Top choice wrong: tau, 4 options & -- & 0.345 [0.271, 0.418] \\
+\quad questions used & -- & 169 \\
+Top choice wrong: tau, 3 options other than the top choice & -- & 0.387 [0.292, 0.479] \\
+\quad questions used & -- & 169 \\
+Top choice wrong: share with $E$ higher for it than for the correct option, ties half & -- & 0.589 [0.513, 0.660] \\
+\quad questions used & -- & 169 \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{6. Checks}} \\
+Split-half tau of own $P$, cyclic against reversed orders & 0.694 [0.666, 0.722] & 0.672 [0.640, 0.702] \\
+Tau, no list, wording ``confident'' alone & 0.590 [0.551, 0.628] & 0.453 [0.404, 0.501] \\
+Tau, no list, wording ``probability'' alone & 0.566 [0.526, 0.605] & 0.411 [0.361, 0.459] \\
+Tau, with list, wording ``confident'' alone & 0.595 [0.558, 0.633] & 0.513 [0.468, 0.558] \\
+Tau, with list, wording ``probability'' alone & 0.548 [0.509, 0.586] & 0.436 [0.388, 0.484] \\
+Tau between the two wordings of $E$, no list & 0.849 [0.824, 0.873] & 0.736 [0.705, 0.766] \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{7. Questions that need their options}} \\
+Share of questions with such a text & 0.158 & 0.288 \\
+Tau, no list, the other questions & 0.595 [0.553, 0.634] & 0.452 [0.396, 0.508] \\
+\quad questions used & 337 & 285 \\
+\bottomrule
+\end{tabular}

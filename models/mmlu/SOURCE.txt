@@ -1,0 +1,5 @@
+https://huggingface.co/datasets/cais/mmlu revision c30699e8356da336a370243923dbaf21066bb9fe mit
+folder "all": dev-00000-of-00001.parquet, test-00000-of-00001.parquet and validation-00000-of-00001.parquet, renamed
+2b19bde1ed8ca6b482fb283abc90e8e0d9d228947029c0b91795d64b28b3bc3f *dev.parquet
+74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7 *test.parquet
+66cdf0b090ccb657d18d13cd81e31fdc55c3467da9642ffb178653268a97c8ef *validation.parquet

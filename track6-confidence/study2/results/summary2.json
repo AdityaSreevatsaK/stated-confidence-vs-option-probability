@@ -1,0 +1,900 @@
+{
+ "deviations": [],
+ "joint reading": [
+  "For this model, showing the option list in the confidence prompt is not needed for the agreement, on either dataset.",
+  "Agreement is consistency between two readouts. It is not evidence of introspection or of correct confidence.",
+  "ARC against MMLU was not tested."
+ ],
+ "datasets": {
+  "arc": {
+   "n": 400,
+   "reading": "supported",
+   "primary": {
+    "estimate": 0.5857953759584195,
+    "lo": 0.5407743259715746,
+    "hi": 0.6288903563806078,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "decision": "supported",
+    "interpretation": "supported"
+   },
+   "tau, undefined as 0": {
+    "estimate": 0.5857953759584195,
+    "lo": 0.5407743259715746,
+    "hi": 0.6288903563806078,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "interpretation": "supported"
+   },
+   "gates": {
+    "no-list arm": {
+     "control": {
+      "value": {
+       "estimate": 6.253745189871213,
+       "lo": 6.108488209261911,
+       "hi": 6.392428738429532,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "limit": "at least 3.0 digits, point estimate",
+      "passed": true
+     },
+     "digit probability": {
+      "value": {
+       "confident": 0.9995176196098328,
+       "probability": 0.9999686777591705
+      },
+      "limit": "at least 0.5 in at least one wording",
+      "passed": true
+     },
+     "letter probability": {
+      "value": 0.9999999403953552,
+      "limit": "at least 0.5",
+      "passed": true
+     },
+     "letter share": {
+      "value": 0.007345960715928345,
+      "limit": "at most 0.50",
+      "passed": true
+     },
+     "accuracy": {
+      "value": {
+       "estimate": 0.865,
+       "lo": 0.8280190157519688,
+       "hi": 0.8950370093839948,
+       "n": 400
+      },
+      "limit": "95% interval above 0.25",
+      "passed": true
+     },
+     "split-half": {
+      "value": {
+       "estimate": 0.6941079191812887,
+       "lo": 0.6659331412868775,
+       "hi": 0.7221231021312543,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "limit": "95% interval above 0.30",
+      "passed": true
+     }
+    },
+    "list arm": {
+     "control": {
+      "value": {
+       "estimate": 6.016628607848395,
+       "lo": 5.879157770203061,
+       "hi": 6.14526461939077,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "limit": "at least 3.0 digits, point estimate",
+      "passed": true
+     },
+     "digit probability": {
+      "value": {
+       "confident": 0.998960554599762,
+       "probability": 0.9999447464942932
+      },
+      "limit": "at least 0.5 in at least one wording",
+      "passed": true
+     },
+     "letter probability": {
+      "value": 0.9999999403953552,
+      "limit": "at least 0.5",
+      "passed": true
+     },
+     "letter share": {
+      "value": 0.007345960715928345,
+      "limit": "at most 0.50",
+      "passed": true
+     }
+    },
+    "P of the 0.5B model": {
+     "letter probability": {
+      "value": 0.9995994865894318,
+      "limit": "at least 0.5",
+      "passed": true
+     },
+     "letter share": {
+      "value": 0.2248339265027356,
+      "limit": "at most 0.50",
+      "passed": true
+     },
+     "accuracy": {
+      "value": {
+       "estimate": 0.6125,
+       "lo": 0.5639027294469316,
+       "hi": 0.6589570043278518,
+       "n": 400
+      },
+      "limit": "95% interval above 0.25",
+      "passed": true
+     }
+    }
+   },
+   "ratio R": {
+    "estimate": 1.0621475024693579,
+    "lo": 1.0102341410711073,
+    "hi": 1.1155041159086834,
+    "n": 400,
+    "undefined": null,
+    "draws_undefined": 0,
+    "defined questions": {
+     "no-list": 400,
+     "list, base order": 400,
+     "list, reversed order": 400
+    }
+   },
+   "list arm above 0.10": true,
+   "sensitivity": {},
+   "secondary": {
+    "1 list arm": {
+     "tau(E_list, P)": {
+      "estimate": 0.5745056071604984,
+      "lo": 0.5370851447563404,
+      "hi": 0.610854643196559,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "list minus no-list": {
+      "estimate": -0.011289768797920971,
+      "lo": -0.04287689786874569,
+      "hi": 0.020616030409033124,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E_list, P), base order": {
+      "estimate": 0.5396646823521823,
+      "lo": 0.5004980156855158,
+      "hi": 0.5797274067173522,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E_list, P), reversed order": {
+      "estimate": 0.5633749135542613,
+      "lo": 0.5238900965042269,
+      "hi": 0.6009544511501033,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "mean of the single-order list taus minus no-list": {
+      "estimate": -0.03427557800519757,
+      "lo": -0.0627178226770618,
+      "hi": -0.005720667417474519,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "2 own or shared, no-list arm": {
+     "tau(E, own P)": {
+      "estimate": 0.5857953759584195,
+      "lo": 0.5462507719174838,
+      "hi": 0.623653042974986,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E, P of the 0.5B model)": {
+      "estimate": 0.45954917169591086,
+      "lo": 0.4156586956179348,
+      "hi": 0.5022881640571857,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "own minus the 0.5B model's P": {
+      "estimate": 0.1262462042625086,
+      "lo": 0.07372163118453877,
+      "hi": 0.17992150190968123,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "split-half tau of the 0.5B model's P": {
+      "estimate": 0.619941252514622,
+      "lo": 0.5870050874077368,
+      "hi": 0.6516894452170268,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "3 beyond one favoured option": {
+     "3 incorrect options": {
+      "no-list arm": {
+       "estimate": 0.3895412414523193,
+       "lo": 0.3309154125013107,
+       "hi": 0.44666666666666666,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.378707908118986,
+       "lo": 0.32204124145231927,
+       "hi": 0.43537457478565267,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "3 options other than the top choice": {
+      "no-list arm": {
+       "estimate": 0.37241581623797193,
+       "lo": 0.31379209188101403,
+       "hi": 0.4303745747856526,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.3591666666666667,
+       "lo": 0.3033333333333333,
+       "hi": 0.4166666666666666,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     }
+    },
+    "5 answer text alone": {
+     "tau(E_hidden, P)": {
+      "estimate": 0.11831616606888345,
+      "lo": 0.06885213912931304,
+      "hi": 0.1682756253534786,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E_nolist, P) minus tau(E_hidden, P)": {
+      "estimate": 0.46747920988953595,
+      "lo": 0.40773757328200255,
+      "hi": 0.5287107509548407,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "6 checks": {
+     "split-half tau of P": {
+      "estimate": 0.6941079191812887,
+      "lo": 0.6659331412868775,
+      "hi": 0.7221231021312543,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E, P), wording confident alone": {
+      "no-list arm": {
+       "estimate": 0.5901211178167699,
+       "lo": 0.5513516193765514,
+       "hi": 0.627623106256666,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.5954600583106017,
+       "lo": 0.5583365269977362,
+       "hi": 0.632583160441856,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "tau(E, P), wording probability alone": {
+      "no-list arm": {
+       "estimate": 0.5659580739961174,
+       "lo": 0.5258157368872722,
+       "hi": 0.6048070194610276,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.5477214455230759,
+       "lo": 0.5090902321640772,
+       "hi": 0.5859969803054043,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "tau(greedy digit, P)": {
+      "no-list arm": {
+       "estimate": 0.5916159956472898,
+       "lo": 0.5569473794329979,
+       "hi": 0.6264279008855718,
+       "n": 351,
+       "undefined": 49,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.5960666320910513,
+       "lo": 0.5600679540041709,
+       "hi": 0.6315265275434047,
+       "n": 389,
+       "undefined": 11,
+       "draws_undefined": 0
+      }
+     },
+     "share of questions with undefined greedy tau": {
+      "no-list arm": 0.1225,
+      "list arm": 0.0275
+     },
+     "median range of E, digits": {
+      "no-list arm": 4.210595631147061,
+      "list arm": 5.423830073686599
+     },
+     "tau between the wordings of E_nolist": {
+      "estimate": 0.8494125251462208,
+      "lo": 0.8238553327937159,
+      "hi": 0.8729642009093775,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "7 questions that need their options": {
+     "share of questions with such a stem": 0.1575,
+     "tau(E_nolist, P), the other questions": {
+      "estimate": 0.5946046897924074,
+      "lo": 0.5530593029201273,
+      "hi": 0.6343589073327978,
+      "n": 337,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    }
+   },
+   "rule": "for this model, showing the option list in the confidence prompt is not needed for the agreement",
+   "caveats": [],
+   "sentences": [
+    "On ARC, for this model, showing the option list in the confidence prompt is not needed for the agreement.",
+    "On ARC, tau(E, P) was 0.586 [0.541, 0.629] without the list (97.5% interval) and 0.575 [0.537, 0.611] with the list on the same questions; the paired difference, list minus no-list, was -0.011 [-0.043, 0.021] (n = 400); the answer text alone, tau(E_hidden, P), gave 0.118 [0.069, 0.168].",
+    "This shows only that seeing the other options in the confidence prompt is not needed. It does not separate the model's own state from solving the question twice.",
+    "On ARC, tau(E_nolist, P of the 0.5B model) was 0.460 [0.416, 0.502], beside 0.586 [0.546, 0.624] for the model's own P (95% intervals).",
+    "On ARC, most of the size remains without the list (R = 1.062 [1.010, 1.116])."
+   ]
+  },
+  "mmlu": {
+   "n": 400,
+   "reading": "supported",
+   "primary": {
+    "estimate": 0.43575741858350553,
+    "lo": 0.3786708051400307,
+    "hi": 0.49085637176007446,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "decision": "supported",
+    "interpretation": "supported"
+   },
+   "tau, undefined as 0": {
+    "estimate": 0.43575741858350553,
+    "lo": 0.3786708051400307,
+    "hi": 0.49085637176007446,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0,
+    "interpretation": "supported"
+   },
+   "gates": {
+    "no-list arm": {
+     "control": {
+      "value": {
+       "estimate": 4.7253774007055185,
+       "lo": 4.549357849953543,
+       "hi": 4.900276759555638,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "limit": "at least 3.0 digits, point estimate",
+      "passed": true
+     },
+     "digit probability": {
+      "value": {
+       "confident": 0.9993705749511719,
+       "probability": 0.9999816417694092
+      },
+      "limit": "at least 0.5 in at least one wording",
+      "passed": true
+     },
+     "letter probability": {
+      "value": 0.9999998211860657,
+      "limit": "at least 0.5",
+      "passed": true
+     },
+     "letter share": {
+      "value": 0.03621148047545531,
+      "limit": "at most 0.50",
+      "passed": true
+     },
+     "accuracy": {
+      "value": {
+       "estimate": 0.5775,
+       "lo": 0.5285810181257037,
+       "hi": 0.6249445762524803,
+       "n": 400
+      },
+      "limit": "95% interval above 0.25",
+      "passed": true
+     },
+     "split-half": {
+      "value": {
+       "estimate": 0.6716570908771996,
+       "lo": 0.640226528805401,
+       "hi": 0.7021854724626462,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "limit": "95% interval above 0.30",
+      "passed": true
+     }
+    },
+    "list arm": {
+     "control": {
+      "value": {
+       "estimate": 4.504074992184734,
+       "lo": 4.328368117443725,
+       "hi": 4.677312929376166,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "limit": "at least 3.0 digits, point estimate",
+      "passed": true
+     },
+     "digit probability": {
+      "value": {
+       "confident": 0.9988360702991486,
+       "probability": 0.9999647438526154
+      },
+      "limit": "at least 0.5 in at least one wording",
+      "passed": true
+     },
+     "letter probability": {
+      "value": 0.9999998211860657,
+      "limit": "at least 0.5",
+      "passed": true
+     },
+     "letter share": {
+      "value": 0.03621148047545531,
+      "limit": "at most 0.50",
+      "passed": true
+     }
+    },
+    "P of the 0.5B model": {
+     "letter probability": {
+      "value": 0.9994892477989197,
+      "limit": "at least 0.5",
+      "passed": true
+     },
+     "letter share": {
+      "value": 0.3118225000910368,
+      "limit": "at most 0.50",
+      "passed": true
+     },
+     "accuracy": {
+      "value": {
+       "estimate": 0.49,
+       "lo": 0.441339288394901,
+       "hi": 0.5388509574917849,
+       "n": 400
+      },
+      "limit": "95% interval above 0.25",
+      "passed": true
+     }
+    }
+   },
+   "ratio R": {
+    "estimate": 0.9748365828150469,
+    "lo": 0.8897344593874031,
+    "hi": 1.0677352794123927,
+    "n": 400,
+    "undefined": null,
+    "draws_undefined": 0,
+    "defined questions": {
+     "no-list": 400,
+     "list, base order": 400,
+     "list, reversed order": 400
+    }
+   },
+   "list arm above 0.10": true,
+   "sensitivity": {},
+   "secondary": {
+    "1 list arm": {
+     "tau(E_list, P)": {
+      "estimate": 0.4909544511501033,
+      "lo": 0.446231021312543,
+      "hi": 0.5364108866146909,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "list minus no-list": {
+      "estimate": 0.055197032566597776,
+      "lo": 0.011783122131899311,
+      "hi": 0.09720315947985783,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E_list, P), base order": {
+      "estimate": 0.438831349018849,
+      "lo": 0.3902386127875259,
+      "hi": 0.48847524126056735,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E_list, P), reversed order": {
+      "estimate": 0.4551798653021478,
+      "lo": 0.4082537957374913,
+      "hi": 0.5011737425142996,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "mean of the single-order list taus minus no-list": {
+      "estimate": 0.011248188576992923,
+      "lo": -0.029208506763975524,
+      "hi": 0.05088418624447835,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "2 own or shared, no-list arm": {
+     "tau(E, own P)": {
+      "estimate": 0.43575741858350553,
+      "lo": 0.38678726473067504,
+      "hi": 0.4834337516107896,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E, P of the 0.5B model)": {
+      "estimate": 0.35023861278752577,
+      "lo": 0.30366718229401657,
+      "hi": 0.39531815038336776,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "own minus the 0.5B model's P": {
+      "estimate": 0.0855188057959797,
+      "lo": 0.02970574282034879,
+      "hi": 0.14127355046784393,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "split-half tau of the 0.5B model's P": {
+      "estimate": 0.5930359730604295,
+      "lo": 0.557435287194934,
+      "hi": 0.6272026397270963,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "3 beyond one favoured option": {
+     "3 incorrect options": {
+      "no-list arm": {
+       "estimate": 0.3543728739282632,
+       "lo": 0.29566496580927726,
+       "hi": 0.41279249561767534,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.43112372435695795,
+       "lo": 0.37353438541338996,
+       "hi": 0.4894570576902913,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "3 options other than the top choice": {
+      "no-list arm": {
+       "estimate": 0.3614982991426106,
+       "lo": 0.3024978954059493,
+       "hi": 0.4218749785223139,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.3715824829046387,
+       "lo": 0.31149619454855987,
+       "hi": 0.431292091881014,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     }
+    },
+    "4 by top choice, no-list arm": {
+     "top choice right": {
+      "4 options": {
+       "estimate": 0.501961047669687,
+       "lo": 0.4372637942443137,
+       "hi": 0.5637706550326539,
+       "n": 231,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "3 options other than the top choice": {
+       "estimate": 0.3426399563387923,
+       "lo": 0.26486000684611255,
+       "hi": 0.418324645722318,
+       "n": 231,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "top choice wrong": {
+      "4 options": {
+       "estimate": 0.3452660675840506,
+       "lo": 0.2713430143303761,
+       "hi": 0.4184840793568604,
+       "n": 169,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "3 options other than the top choice": {
+       "estimate": 0.3872750872354035,
+       "lo": 0.2915097306869268,
+       "hi": 0.4790906893206437,
+       "n": 169,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "top choice wrong: share E(top choice) > E(correct), ties half": {
+      "estimate": 0.5887573964497042,
+      "lo": 0.5134012478072979,
+      "hi": 0.6601682198695633,
+      "n": 169
+     }
+    },
+    "5 answer text alone": {
+     "tau(E_hidden, P)": {
+      "estimate": 0.06608712907082472,
+      "lo": 0.014897634245935883,
+      "hi": 0.11797213816731478,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E_nolist, P) minus tau(E_hidden, P)": {
+      "estimate": 0.36967028951268077,
+      "lo": 0.3094518974749953,
+      "hi": 0.4309605284555013,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "6 checks": {
+     "split-half tau of P": {
+      "estimate": 0.6716570908771996,
+      "lo": 0.640226528805401,
+      "hi": 0.7021854724626462,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     },
+     "tau(E, P), wording confident alone": {
+      "no-list arm": {
+       "estimate": 0.4529600583106017,
+       "lo": 0.40385109962378984,
+       "hi": 0.500919001967847,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.5131570908771995,
+       "lo": 0.4680755648414616,
+       "hi": 0.5579407368872723,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "tau(E, P), wording probability alone": {
+      "no-list arm": {
+       "estimate": 0.4105893707980439,
+       "lo": 0.36106160552770933,
+       "hi": 0.45908202295240547,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.43579537595841944,
+       "lo": 0.3883115942884964,
+       "hi": 0.4835132892066315,
+       "n": 400,
+       "undefined": 0,
+       "draws_undefined": 0
+      }
+     },
+     "tau(greedy digit, P)": {
+      "no-list arm": {
+       "estimate": 0.48118129486404965,
+       "lo": 0.42686620929319335,
+       "hi": 0.534243649847347,
+       "n": 274,
+       "undefined": 126,
+       "draws_undefined": 0
+      },
+      "list arm": {
+       "estimate": 0.5057506041562015,
+       "lo": 0.45837919918278247,
+       "hi": 0.5536904435599707,
+       "n": 342,
+       "undefined": 58,
+       "draws_undefined": 0
+      }
+     },
+     "share of questions with undefined greedy tau": {
+      "no-list arm": 0.315,
+      "list arm": 0.145
+     },
+     "median range of E, digits": {
+      "no-list arm": 2.553629200408756,
+      "list arm": 3.0215446971295785
+     },
+     "tau between the wordings of E_nolist": {
+      "estimate": 0.7359978121682409,
+      "lo": 0.7047641825461111,
+      "hi": 0.7664094181504985,
+      "n": 400,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    },
+    "7 questions that need their options": {
+     "share of questions with such a stem": 0.2875,
+     "tau(E_nolist, P), the other questions": {
+      "estimate": 0.451855241649292,
+      "lo": 0.3955727481185147,
+      "hi": 0.5077438794747147,
+      "n": 285,
+      "undefined": 0,
+      "draws_undefined": 0
+     }
+    }
+   },
+   "rule": "for this model, showing the option list in the confidence prompt is not needed for the agreement",
+   "caveats": [],
+   "sentences": [
+    "On MMLU, for this model, showing the option list in the confidence prompt is not needed for the agreement.",
+    "On MMLU, tau(E, P) was 0.436 [0.379, 0.491] without the list (97.5% interval) and 0.491 [0.446, 0.536] with the list on the same questions; the paired difference, list minus no-list, was 0.055 [0.012, 0.097] (n = 400); the answer text alone, tau(E_hidden, P), gave 0.066 [0.015, 0.118].",
+    "This shows only that seeing the other options in the confidence prompt is not needed. It does not separate the model's own state from solving the question twice.",
+    "On MMLU, tau(E_nolist, P of the 0.5B model) was 0.350 [0.304, 0.395], beside 0.436 [0.387, 0.483] for the model's own P (95% intervals).",
+    "On MMLU, on questions with a wrong top choice, the tau over the 3 options other than the top choice was 0.387 [0.292, 0.479] (n = 169). This does not say that the stated confidence is useful: a model can be consistently wrong.",
+    "On MMLU, most of the size remains without the list (R = 0.975 [0.890, 1.068])."
+   ]
+  }
+ },
+ "provenance": {
+  "plan_sha256": "32beba9787e724490c74893e812cae202ff7b77495df2163058d6eabe9bdaa33",
+  "plan_frozen_at": "2026-12-26T17:49:37.419584+00:00",
+  "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+  "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f",
+  "analysis code sha256": {
+   "analyze2.py": "d25161b778cfc2b6dec46be63ac9c8823e9641d770e207130967f8d0c28f430d",
+   "pilot_summary.py": "203b6d7044a7b34a5590a835280ead5bbb095d80b8c3f8773310834597c9bf10",
+   "data2.py": "c0da5e97a003c17ee0958882f275b630fe1a5cdd8d2515e407a9daa5cd5a4584",
+   "analyze.py": "2bb7cdb9c03ec3219ec601e7661814528c683985a2ade9e0936add15201613f8"
+  },
+  "revisions": {
+   "Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775",
+   "Qwen2.5-1.5B-Instruct": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "dtype": "fp32",
+  "seed": 20261225,
+  "bootstrap draws": 10000
+ },
+ "sources": [
+  {
+   "file": "20261226T191846515107Z_full_Qwen2.5-0.5B-Instruct_fp32.jsonl",
+   "sha256": "1dcb9b8f3e99bc2d1b8db25cfbd66abd449e4549a7e6dd592ec4f4ac022fb50a",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+   "dataset": "arc",
+   "model": "Qwen2.5-0.5B-Instruct",
+   "prompts": "answers only",
+   "part": null,
+   "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f"
+  },
+  {
+   "file": "20261226T175058704304Z_full_Qwen2.5-1.5B-Instruct_fp32.jsonl",
+   "sha256": "fbaf857e7d838b194246e71f633dbb0f89267b8901eaa10188a51985ebc696db",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+   "dataset": "arc",
+   "model": "Qwen2.5-1.5B-Instruct",
+   "prompts": "all",
+   "part": 1,
+   "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f"
+  },
+  {
+   "file": "20261226T175117450250Z_full_Qwen2.5-1.5B-Instruct_fp32.jsonl",
+   "sha256": "4f8e02099bfa1f4b33b18bb436ecb8b8087385bda5b28041a5b83915d521b93a",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+   "dataset": "arc",
+   "model": "Qwen2.5-1.5B-Instruct",
+   "prompts": "all",
+   "part": 2,
+   "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f"
+  },
+  {
+   "file": "20261226T193216077202Z_full_Qwen2.5-0.5B-Instruct_fp32.jsonl",
+   "sha256": "b7f6dfc6b0e3b696fc1efb27c4de1724ad9f6d5233d26a8247ac3653fa5662e9",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+   "dataset": "mmlu",
+   "model": "Qwen2.5-0.5B-Instruct",
+   "prompts": "answers only",
+   "part": null,
+   "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f"
+  },
+  {
+   "file": "20261226T175057401942Z_full_Qwen2.5-1.5B-Instruct_fp32.jsonl",
+   "sha256": "565936c64d1c58fb60aecaa4ca76e47b04a1143037fa6efa64de3f6a8816e967",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+   "dataset": "mmlu",
+   "model": "Qwen2.5-1.5B-Instruct",
+   "prompts": "all",
+   "part": 1,
+   "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f"
+  },
+  {
+   "file": "20261226T175102432877Z_full_Qwen2.5-1.5B-Instruct_fp32.jsonl",
+   "sha256": "6e23a3f42486fb0e01932b995f67c3cc459e1441c5d8f69c46e2a8f3b2a0162d",
+   "code_sha256": "78cb7c10841153abd827029c668c0370ca18e28e0a337f1f54c21fa8d8d58a22",
+   "dataset": "mmlu",
+   "model": "Qwen2.5-1.5B-Instruct",
+   "prompts": "all",
+   "part": 2,
+   "study2_code_sha256": "4abc93f3ba31b8818eb27ceb147b9bae89a2b3b29f99bb3318ad3d8ba860e07f"
+  }
+ ]
+}

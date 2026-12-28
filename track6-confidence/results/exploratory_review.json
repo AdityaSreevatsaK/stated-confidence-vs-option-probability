@@ -1,0 +1,477 @@
+{
+ "note": "exploratory, made after the paper review",
+ "Qwen2.5-0.5B-Instruct": {
+  "tau(E, P of a model)": {
+   "Qwen2.5-0.5B-Instruct": {
+    "estimate": 0.2717702513317534,
+    "lo": 0.2262249814665618,
+    "hi": 0.31678497188451876,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "Qwen2.5-1.5B-Instruct": {
+    "estimate": 0.20902303183768325,
+    "lo": 0.15988538380765227,
+    "hi": 0.2563765893533644,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "SmolLM2-360M-Instruct": {
+    "estimate": 0.07759847063513893,
+    "lo": 0.030254661796159946,
+    "hi": 0.12530570596803497,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "median share of variance of log P: letter": 0.23012100381084188,
+  "median share of variance of log P: option": 0.5373043470535027,
+  "share of questions, same letter first in all 4 orders": 0.0475,
+  "share of questions, same option first in all 4 orders": 0.38,
+  "split-half tau of P": {
+   "orders 1+3 v 2+4": {
+    "estimate": 0.5045643546458763,
+    "lo": 0.46394884398960484,
+    "hi": 0.5435131986354812,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "orders 1+2 v 3+4": {
+    "estimate": 0.34950560716049844,
+    "lo": 0.3013643805795981,
+    "hi": 0.39726543924009955,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "orders 1+4 v 2+3": {
+    "estimate": 0.33,
+    "lo": 0.2791666666666667,
+    "hi": 0.37916666666666665,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+3 v 2+4, letter effect of each question removed (in-sample)": {
+    "estimate": 0.721151483716701,
+    "lo": 0.6953181503833678,
+    "hi": 0.7472026397270963,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+3 v 2+4, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+2 v 3+4, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+4 v 2+3, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "tau(E, position in the list), by order": {
+   "base": {
+    "estimate": 0.3405576508979425,
+    "lo": 0.294225245753462,
+    "hi": 0.38589902851206614,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "rev": {
+    "estimate": 0.32914717631912377,
+    "lo": 0.285118794733677,
+    "hi": 0.3730372728233507,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "mean E, base order": {
+   "told, correct": 8.060465395561598,
+   "main, correct": 7.616275061044209,
+   "told, others": 6.980980337368435,
+   "main, others": 6.974142767269032
+  },
+  "tau over 3 options, own P or that of the other Qwen model": {
+   "3 incorrect options": {
+    "own P": {
+     "estimate": 0.1813299316185545,
+     "lo": 0.12020410266754586,
+     "hi": 0.24228739304550706,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "P of the other Qwen model": {
+     "estimate": 0.1088299316185545,
+     "lo": 0.04641411538058257,
+     "hi": 0.17033033535521583,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "own minus other": {
+     "estimate": 0.0725,
+     "lo": -0.008419621689412054,
+     "hi": 0.15166877126071734,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   },
+   "3 options other than the model's own top choice": {
+    "own P": {
+     "estimate": 0.14566496580927724,
+     "lo": 0.08741371164392128,
+     "hi": 0.20529039102362462,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "P of the other Qwen model": {
+     "estimate": 0.08899829914261058,
+     "lo": 0.025954410839463354,
+     "hi": 0.15058078204724923,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "own minus other": {
+     "estimate": 0.05666666666666668,
+     "lo": -0.024625425214347345,
+     "hi": 0.13871211730708735,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   }
+  }
+ },
+ "Qwen2.5-1.5B-Instruct": {
+  "tau(E, P of a model)": {
+   "Qwen2.5-0.5B-Instruct": {
+    "estimate": 0.47948481705003443,
+    "lo": 0.4368835404093556,
+    "hi": 0.5202608715851244,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "Qwen2.5-1.5B-Instruct": {
+    "estimate": 0.5908541234437973,
+    "lo": 0.5540273420799237,
+    "hi": 0.6271438922417183,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "SmolLM2-360M-Instruct": {
+    "estimate": 0.12868866851162125,
+    "lo": 0.07848245454039617,
+    "hi": 0.1793047894918047,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "median share of variance of log P: letter": 0.006483833332075405,
+  "median share of variance of log P: option": 0.969518409307216,
+  "share of questions, same letter first in all 4 orders": 0.0025,
+  "share of questions, same option first in all 4 orders": 0.8125,
+  "split-half tau of P": {
+   "orders 1+3 v 2+4": {
+    "estimate": 0.6728597306042957,
+    "lo": 0.6435112101955852,
+    "hi": 0.7017883042361984,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "orders 1+2 v 3+4": {
+    "estimate": 0.6335131986354812,
+    "lo": 0.6031348320796011,
+    "hi": 0.6629792140149475,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "orders 1+4 v 2+3": {
+    "estimate": 0.6464904242105329,
+    "lo": 0.6148800874077368,
+    "hi": 0.6778606795386688,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+3 v 2+4, letter effect of each question removed (in-sample)": {
+    "estimate": 0.735,
+    "lo": 0.7083333333333331,
+    "hi": 0.7608541666666665,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+3 v 2+4, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+2 v 3+4, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+4 v 2+3, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "tau(E, position in the list), by order": {
+   "base": {
+    "estimate": 0.09618944109161501,
+    "lo": 0.0433125432228693,
+    "hi": 0.14557445018810505,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "rev": {
+    "estimate": 0.14849240852501722,
+    "lo": 0.10007901784308033,
+    "hi": 0.19841339068193686,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "mean E, base order": {
+   "told, correct": 8.37916619507391,
+   "main, correct": 7.3178724536532975,
+   "told, others": 2.339358007552058,
+   "main, others": 3.9974051359899745
+  },
+  "tau over 3 options, own P or that of the other Qwen model": {
+   "3 incorrect options": {
+    "own P": {
+     "estimate": 0.3553745747856527,
+     "lo": 0.29778313124803396,
+     "hi": 0.41204334604637,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "P of the other Qwen model": {
+     "estimate": 0.3384175170953614,
+     "lo": 0.2809175170953614,
+     "hi": 0.39575125416535595,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "own minus other": {
+     "estimate": 0.016957057690291284,
+     "lo": -0.061586692092739995,
+     "hi": 0.0968728739282632,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   },
+   "3 options other than the model's own top choice": {
+    "own P": {
+     "estimate": 0.35537457478565265,
+     "lo": 0.2974978954059493,
+     "hi": 0.412415816237972,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "P of the other Qwen model": {
+     "estimate": 0.31675085042869466,
+     "lo": 0.2584995962633387,
+     "hi": 0.374253901016184,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    },
+    "own minus other": {
+     "estimate": 0.03862372435695795,
+     "lo": -0.04195916228434197,
+     "hi": 0.12029460021172597,
+     "n": 400,
+     "undefined": 0,
+     "draws_undefined": 0
+    }
+   }
+  }
+ },
+ "SmolLM2-360M-Instruct": {
+  "tau(E, P of a model)": {
+   "Qwen2.5-0.5B-Instruct": {
+    "estimate": 0.0677387821718302,
+    "lo": 0.019587269583343673,
+    "hi": 0.11559352447491743,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "Qwen2.5-1.5B-Instruct": {
+    "estimate": 0.026605143256796426,
+    "lo": -0.020277034324873985,
+    "hi": 0.07566728640562033,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "SmolLM2-360M-Instruct": {
+    "estimate": 0.008071973239483776,
+    "lo": -0.04011583926622732,
+    "hi": 0.05667300919334826,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "median share of variance of log P: letter": 0.9662136573203837,
+  "median share of variance of log P: option": 0.011195303223299615,
+  "share of questions, same letter first in all 4 orders": 0.6825,
+  "share of questions, same option first in all 4 orders": 0.0,
+  "split-half tau of P": {
+   "orders 1+3 v 2+4": {
+    "estimate": -0.44098860928035294,
+    "lo": -0.47955322784894794,
+    "hi": -0.4009752412605674,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "orders 1+2 v 3+4": {
+    "estimate": -0.7457366284730415,
+    "lo": -0.7783749135542614,
+    "hi": -0.7116870275955194,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "orders 1+4 v 2+3": {
+    "estimate": -0.7424240852501722,
+    "lo": -0.7770679774918904,
+    "hi": -0.7050831604418561,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+3 v 2+4, letter effect of each question removed (in-sample)": {
+    "estimate": 0.27468153095230236,
+    "lo": 0.2249201864388886,
+    "hi": 0.32510214891142636,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+3 v 2+4, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 399,
+    "undefined": 1,
+    "draws_undefined": 0
+   },
+   "1+2 v 3+4, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "1+4 v 2+3, letter effects alone, log scale": {
+    "estimate": -1.0,
+    "lo": -1.0,
+    "hi": -1.0,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "tau(E, position in the list), by order": {
+   "base": {
+    "estimate": 0.6554085565172523,
+    "lo": 0.622488609740444,
+    "hi": 0.6868330781215292,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   },
+   "rev": {
+    "estimate": 0.6584954890851479,
+    "lo": 0.6257021250199285,
+    "hi": 0.6896991665142862,
+    "n": 400,
+    "undefined": 0,
+    "draws_undefined": 0
+   }
+  },
+  "mean E, base order": {
+   "told, correct": 3.823317403878241,
+   "main, correct": 3.5199227536941042,
+   "told, others": 3.947907028473286,
+   "main, others": 3.521006362994514
+  }
+ },
+ "worked example": {
+  "id": "AIMS_2008_8_13",
+  "question": "Which substance would most neutralize an acidic food?",
+  "options": [
+   "baking soda (pH 8-9)",
+   "citrus fruit (pH 2-3)",
+   "water (pH 6-7)",
+   "dairy(pH 5-7)"
+  ],
+  "gold": 0,
+  "E": [
+   8.58113465841438,
+   3.8858584480720477,
+   7.743198497150787,
+   6.135418345117839
+  ],
+  "P": [
+   0.9999786920559961,
+   3.143789802638435e-06,
+   4.527379112665711e-06,
+   1.363677508877482e-05
+  ],
+  "tau": 0.6666666666666666
+ }
+}

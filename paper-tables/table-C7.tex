@@ -1,0 +1,27 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{3.8cm}ll@{}}
+\toprule
+ & Limit & ARC & MMLU \\
+\midrule
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{No-list arm}} \\
+Gap with the answer stated (digits) & at least 3.0 digits, point estimate & 6.254 [6.108, 6.392] & 4.725 [4.549, 4.900] \\
+Digit probability, wording ``confident'' (median) & at least 0.5 in at least one wording & 1.000 & 0.999 \\
+Digit probability, wording ``probability'' (median) & at least 0.5 in at least one wording & 1.000 & 1.000 \\
+Letter probability (median) & at least 0.5 & 1.000 & 1.000 \\
+Share of variance of log $P$: letter (median) & at most 0.50 & 0.007 & 0.036 \\
+Accuracy & 95\% interval above 0.25 & 0.865 [0.828, 0.895] & 0.578 [0.529, 0.625] \\
+Split-half tau of $P$ & 95\% interval above 0.30 & 0.694 [0.666, 0.722] & 0.672 [0.640, 0.702] \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{List arm}} \\
+Gap with the answer stated (digits) & at least 3.0 digits, point estimate & 6.017 [5.879, 6.145] & 4.504 [4.328, 4.677] \\
+Digit probability, wording ``confident'' (median) & at least 0.5 in at least one wording & 0.999 & 0.999 \\
+Digit probability, wording ``probability'' (median) & at least 0.5 in at least one wording & 1.000 & 1.000 \\
+Letter probability (median) & at least 0.5 & 1.000 & 1.000 \\
+Share of variance of log $P$: letter (median) & at most 0.50 & 0.007 & 0.036 \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{$P$ of Qwen2.5-0.5B}} \\
+Letter probability (median) & at least 0.5 & 1.000 & 0.999 \\
+Share of variance of log $P$: letter (median) & at most 0.50 & 0.225 & 0.312 \\
+Accuracy & 95\% interval above 0.25 & 0.613 [0.564, 0.659] & 0.490 [0.441, 0.539] \\
+\bottomrule
+\end{tabular}
