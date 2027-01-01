@@ -15,15 +15,19 @@ A language model that answers a multiple-choice question gives two signals of co
 
 The measure is Kendall's tau-b between E and P over the four options, averaged over the questions. It is 1 if both signals order the options alike, -1 if they order them in opposite ways, and on average 0 if there is no link. Each experiment has a plan that was frozen before its full run. Agreement is called "supported" if the whole interval of the mean tau is above 0.10.
 
+The frozen plans name roles such as 'the lead', 'the analysis developer' and reviewers. These were AI assistants (Claude) working under the author's direction. The choice between two courses in section 2 of the first plan was the author's to make.
+
 **First experiment: 400 ARC questions, three models.** Both prompts show the four options.
 
 | Model | Mean tau (98.33% interval) | Decision |
 |---|---|---|
 | Qwen2.5-1.5B-Instruct | 0.59 (0.55 to 0.63) | supported |
 | Qwen2.5-0.5B-Instruct | 0.27 (0.22 to 0.33) | supported |
-| SmolLM2-360M-Instruct | 0.01 (-0.05 to 0.07) | not interpreted: it failed a control |
+| SmolLM2-360M-Instruct | 0.01 (-0.05 to 0.07) | not interpreted: it failed the positive control and the split-half check of P (the decision rule alone gives "negligible") |
 
 For SmolLM2-360M, exploratory analyses suggest that it answered mostly by position. Its tau says nothing about confidence.
+
+With the most likely digit in place of E, tau was 0.59 (95% interval 0.55 to 0.62) for Qwen2.5-1.5B, but only 0.09 (0.05 to 0.13) for Qwen2.5-0.5B, which is not above the margin of 0.10. Undefined questions (1% and 26%) count as 0.
 
 **Second experiment: Qwen2.5-1.5B, 400 new ARC questions and 400 MMLU questions.** The confidence prompt no longer shows the list of options.
 
@@ -97,6 +101,7 @@ Numbers that stand only in the text:
 | Section 4.3: tau where the top choice is correct and left out | `T/results/exploratory.json` |
 | Section 4.4: one prompt with the most likely digit | `T/results/exploratory.json` |
 | Section 4.4: areas under the ROC curve | `T/results/summary.json`, "7 calibration" |
+| Section 4.4: most likely digit, and its planned difference from E | `T/results/summary.json`, "8 greedy loss" |
 | Section 5.2: most likely digit, undefined questions counted as 0 | lines `greedy_zero` in `rerun/independent_check2.txt`, from `T/study2/check/independent_check2.py` |
 | Section 3.4, Section 7 and Appendix B: simulations of the first experiment | `T/results/simulation.json` and `T/notes/simulation.md`, from `T/code/simulate.py` (with `--simulations`) |
 | Section 3.4: simulations of the second experiment | `T/study2/simulation.json` and `simulation.md`, from `T/study2/code/simulate2.py` (with `--simulations`) |
@@ -185,7 +190,7 @@ Another processor can give slightly different probabilities.
 
 ## 6. Limits
 
-- The interpreted results come from two related models of one family in the first experiment, and from one of them in the second. They do not extend to larger models, to models trained for long reasoning, or to free-form answers.
+- The interpreted results come from two related models of one family in the first experiment, and from one of them in the second. They do not extend to larger models, to models trained for long reasoning, or to free-form answers. The other Qwen2.5 model used for comparison is of the same family, so shared agreement may reflect shared training data.
 - Qwen2.5-1.5B was the only one of five piloted models that passed the control, and the control is related to the outcome. It is probably not a typical small model. The values of tau of the removed models are unknown, not low.
 - Every confidence prompt except the baseline with the question hidden shows the question, so the model can solve it twice. The study does not test whether a model has access to its own state.
 - E and P come from the first token of the reply. No text is generated.
