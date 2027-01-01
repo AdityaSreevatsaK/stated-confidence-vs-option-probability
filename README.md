@@ -2,7 +2,7 @@
 
 Code, plans, records and results of the paper **"Stated Confidence and Option Probability Partly Agree Within Questions in Two Qwen2.5 Models"**.
 
-Author: Aditya Sreevatsa K, Independent Researcher.
+Author: Aditya Sreevatsa K, Independent Author.
 
 ## 1. The study in short
 
@@ -23,7 +23,7 @@ The measure is Kendall's tau-b between E and P over the four options, averaged o
 | Qwen2.5-0.5B-Instruct | 0.27 (0.22 to 0.33) | supported |
 | SmolLM2-360M-Instruct | 0.01 (-0.05 to 0.07) | not interpreted: it failed a control |
 
-SmolLM2-360M answered mostly by position (exploratory). Its tau says nothing about confidence.
+For SmolLM2-360M, exploratory analyses suggest that it answered mostly by position. Its tau says nothing about confidence.
 
 **Second experiment: Qwen2.5-1.5B, 400 new ARC questions and 400 MMLU questions.** The confidence prompt no longer shows the list of options.
 
@@ -71,23 +71,23 @@ New results, tables and figures: (your folder)
 
 The saved results were made with Python 3.12.4 and the versions in `requirements.txt`, on Windows. Another processor, system or library version can change late decimals. The command then lists each difference with its size. Another version of matplotlib or fonttools also changes the bytes of the PDF file, but not what it shows.
 
-**Pilot data:** no agreement between E and P is calculated from the pilot records here. Only `pilot_summary.py` reads them, and it calculates the checks of Table C.6. Please keep to this rule: the pilot decided which models stayed, and that choice must not depend on the result.
+**Pilot data:** no agreement between E and P is calculated from the pilot records here. Only `pilot_summary.py` reads them, and it calculates the checks of Table 6. Please keep to this rule: the pilot decided which models stayed, and that choice must not depend on the result.
 
 ## 3. Which table or figure comes from where
 
-Numbers are those of the journal version. In the paths, `T` is `track6-confidence`. All scripts named here are run by `reproduce.py`, except where the table says otherwise. `make_latex_tables.py` and `make_latex_tables2.py` round the saved numbers and write the tables.
+Table, figure and section numbers are those of the paper. Four files in `paper-tables/` keep names from an earlier numbering: `table-C6`, `table-C7`, `table-D8` and `table-D9` are Tables 6 to 9. In the paths, `T` is `track6-confidence`. All scripts named here are run by `reproduce.py`, except where the table says otherwise. `make_latex_tables.py` and `make_latex_tables2.py` round the saved numbers and write the tables.
 
-| In the paper | Table as printed | Numbers | Script |
+| In the paper | Table file | Numbers | Script |
 |---|---|---|---|
 | Table 1: worked example | `paper-tables/table-1.tex` | `T/results/exploratory_review.json`, "worked example" | `T/code/exploratory_review.py` |
 | Table 2: gates | (limits, no results) | the two `plan.md` | |
-| Table 3: main results, first experiment | `paper-tables/table-3.tex` | `T/results/summary.json`; rows marked with a dagger: `exploratory_review.json` | `T/code/analyze.py`, `exploratory_review.py` |
+| Table 3: main results, first experiment | `paper-tables/table-3.tex` | `T/results/summary.json`; rows marked with a dagger (in the paper, with a raised "a"): `exploratory_review.json` | `T/code/analyze.py`, `exploratory_review.py` |
 | Table 4: letter and position effects | `paper-tables/table-4.tex` | `T/results/exploratory_review.json`; planned row: `summary.json` | the same |
 | Table 5: main results, second experiment | `paper-tables/table-5.tex` | `T/study2/results/summary2.json` | `T/study2/code/analyze2.py` |
-| Table C.6: pilot | `paper-tables/table-C6.tex` | `T/study2/pilot.json` | `T/study2/code/pilot_summary.py` |
-| Table C.7: gates, second experiment | `paper-tables/table-C7.tex` | `T/study2/results/summary2.json` | `T/study2/code/analyze2.py` |
-| Table D.8: further results, first experiment | `paper-tables/table-D8.tex` | `T/results/summary.json` | `T/code/analyze.py` |
-| Table D.9: further results, second experiment | `paper-tables/table-D9.tex` | `T/study2/results/summary2.json` | `T/study2/code/analyze2.py` |
+| Table 6: pilot | `paper-tables/table-C6.tex` | `T/study2/pilot.json` | `T/study2/code/pilot_summary.py` |
+| Table 7: gates, second experiment | `paper-tables/table-C7.tex` | `T/study2/results/summary2.json` | `T/study2/code/analyze2.py` |
+| Table 8: further results, first experiment | `paper-tables/table-D8.tex` | `T/results/summary.json` | `T/code/analyze.py` |
+| Table 9: further results, second experiment | `paper-tables/table-D9.tex` | `T/study2/results/summary2.json` | `T/study2/code/analyze2.py` |
 | Figure 1: tau beside secondary values | `paper-tables/figure-1.pdf`, `.png` | `T/results/summary.json` | `T/code/figures.py` (file `fig2_comparisons`) |
 
 Numbers that stand only in the text:
@@ -112,7 +112,9 @@ Numbers that stand only in the text:
 |---|---|
 | `reproduce.py` | the one command of section 2 |
 | `sample_counts.py` | counts of questions that Appendix B gives |
-| `paper-tables/` | the result tables and the figure as the paper prints them |
+| `AGENTS.md` | short guide for changing this repository: what must stay as it is, and how to check a change |
+| `SHA256SUMS.txt` | SHA-256 of all plans, scripts, records and saved results |
+| `paper-tables/` | the result tables and the figure of the paper |
 | `track6-confidence/plan.md`, `plan.frozen.json` | frozen plan of the first experiment, its SHA-256 and the time of the freeze |
 | `track6-confidence/code/` | scripts of the first experiment |
 | `track6-confidence/raw/` | records of its full runs, 4 files |
